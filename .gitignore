@@ -2,3 +2,4 @@ __pycache__/
 data/hourly_stockouts.csv
 data/trips/
 data/demand_rates.csv
+data/model_inputs.pkl
