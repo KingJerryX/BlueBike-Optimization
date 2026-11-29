@@ -407,6 +407,22 @@ def build_inputs():
 
 
 # ---------------------------------------------------------------- experiments
+def rule_levels(inputs, threshold=2, low=0.25, high=0.75):
+    """Rule-of-thumb start levels, no solver: stations that gain >= threshold bikes net over service hours 4-6
+    (7-10 a.m., weekdays) start `low` full, those that lose >= threshold start `high` full, the rest half full;
+    scaled to total_bikes (floor, then largest remainder)."""
+    docks, B = inputs["stations"].docks.to_numpy(), inputs["total_bikes"]
+    weekday = np.array([day_type(d) != "weekend" for d in inputs["train_days"]])
+    net = (inputs["dropoffs"][weekday].mean(0) - inputs["pickups"][weekday].mean(0))[:, 4:7].sum(1)
+    frac = np.where(net > threshold, low, np.where(net < -threshold, high, 0.5))
+    levels = np.clip(np.round(frac * docks), 0, docks)
+    levels = levels * min(1, B / levels.sum())
+    out = np.floor(levels).astype(int)
+    for i in np.argsort(-(levels - out))[:max(B - out.sum(), 0)]:
+        out[i] = min(out[i] + 1, docks[i])
+    return out
+
+
 def make_policy(inputs, method, trucks=0, truck_capacity=20, curve_kind="stochastic", total_bikes=None,
                 shifts=("overnight",), solver_log=None):
     """method: none | reset (unlimited trucks, jump to targets) | greedy-half | greedy | mip.
@@ -432,6 +448,8 @@ def make_policy(inputs, method, trucks=0, truck_capacity=20, curve_kind="stochas
             return inventory
         kind, shift = day_type(day), shift_settings[shift_name]
         if method == "reset":
+            if curve_kind == "rule":
+                return rule_levels(inputs)
             return docks // 2 if curve_kind == "half" else (inputs["lyft_morning"] if curve_kind == "lyft" else targets(kind, shift_name, int(inventory.sum())))
         if method == "greedy-half":
             return greedy_routes(inventory, docks // 2, travel[shift_name], trucks, truck_capacity, shift["minutes"])
@@ -451,6 +469,7 @@ EXPERIMENTS = {
     "none": dict(method="none"),
     "reset-half": dict(method="reset", curve_kind="half"),
     "reset-lyft": dict(method="reset", curve_kind="lyft"),
+    "reset-rule": dict(method="reset", curve_kind="rule"),
     **{f"reset-{kind}": dict(method="reset", curve_kind=kind)
        for kind in ("deterministic", "stochastic", "robust", "deterministic-corrected", "stochastic-corrected", "robust-corrected")},
     "reset-stochastic-corrected-plus-midday": dict(method="reset", curve_kind="stochastic-corrected", shifts=("overnight", "midday")),
