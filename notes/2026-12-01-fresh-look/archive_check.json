@@ -1,0 +1,184 @@
+{
+ "coverage": {
+  "first": "2026-09-09T02:06:11.000000",
+  "last": "2026-10-31T19:49:22.000000",
+  "snapshots": 6051,
+  "stations_all_boston": 632,
+  "gap_minutes": {
+   "median": 12.0,
+   "p90": 13.1,
+   "p99": 14.6,
+   "max": 444.0
+  },
+  "gaps_over_1h": [
+   [
+    "2026-09-09 02:06",
+    5.3
+   ],
+   [
+    "2026-09-09 07:24",
+    3.8
+   ],
+   [
+    "2026-09-09 11:14",
+    3.4
+   ],
+   [
+    "2026-09-09 14:40",
+    2.6
+   ],
+   [
+    "2026-09-09 17:13",
+    2.1
+   ],
+   [
+    "2026-09-09 19:17",
+    2.0
+   ],
+   [
+    "2026-09-09 21:18",
+    5.1
+   ],
+   [
+    "2026-09-10 03:03",
+    5.1
+   ],
+   [
+    "2026-09-10 08:11",
+    4.3
+   ],
+   [
+    "2026-09-10 12:29",
+    2.6
+   ],
+   [
+    "2026-09-10 15:08",
+    1.7
+   ],
+   [
+    "2026-09-11 03:31",
+    1.9
+   ],
+   [
+    "2026-09-30 03:13",
+    7.4
+   ],
+   [
+    "2026-10-21 03:02",
+    2.4
+   ],
+   [
+    "2026-10-21 08:38",
+    3.8
+   ]
+  ],
+  "rows_per_snapshot": {
+   "median": 625,
+   "min": 619
+  }
+ },
+ "cambridge": {
+  "stations_found": 101,
+  "of": 101,
+  "missing": [],
+  "rows": 599733,
+  "rows_per_station_per_snapshot": 0.981,
+  "late_starters": {
+   "M32102": "2026-10-02 14:37:22",
+   "M32103": "2026-10-14 22:38:53",
+   "M32104": "2026-10-21 00:38:33"
+  },
+  "docks_differ_from_november": 41,
+  "docks_sum": {
+   "archive_usable_median": 1975,
+   "november_logs": 1959
+  },
+  "late_starters_first_trip": {
+   "M32102": "2026-10-01",
+   "M32103": "2026-10-02",
+   "M32104": "2026-10-20"
+  }
+ },
+ "trip_agreement": {
+  "lag": 2,
+  "series": "available+disabled",
+  "exact": 0.778,
+  "within1": 0.96,
+  "corr": 0.834,
+  "note": "intervals between consecutive snapshots where the station count or the trips changed"
+ },
+ "unexplained_moves_5plus": {
+  "per_day": 50.5,
+  "bikes_per_day": 391,
+  "added": 1559,
+  "removed": 1115,
+  "share_10pm_to_6am": 0.08,
+  "by_clock_hour": {
+   "5": 1,
+   "6": 9,
+   "7": 84,
+   "8": 248,
+   "9": 325,
+   "10": 284,
+   "11": 216,
+   "12": 142,
+   "13": 160,
+   "14": 156,
+   "15": 51,
+   "16": 161,
+   "17": 174,
+   "18": 138,
+   "19": 106,
+   "20": 119,
+   "21": 89,
+   "22": 162,
+   "23": 49
+  }
+ },
+ "stockouts_weekday": {
+  "empty": 0.134,
+  "full": 0.063
+ },
+ "bikes_at_3am": {
+  "median": 812,
+  "min": 687,
+  "max": 912,
+  "days": 52,
+  "disabled_median": 39
+ },
+ "service_days_with_a_3am_snapshot": {
+  "n": 52,
+  "of": 61,
+  "missing": [
+   "2026-09-01",
+   "2026-09-02",
+   "2026-09-03",
+   "2026-09-04",
+   "2026-09-05",
+   "2026-09-06",
+   "2026-09-07",
+   "2026-09-08",
+   "2026-09-09"
+  ]
+ },
+ "unexplained_moves_hourly_6plus": {
+  "per_day": 27.7,
+  "bikes_per_day": 349,
+  "share_10pm_to_6am": 0.07,
+  "share_7am_to_noon": 0.4
+ },
+ "november_stand_ins": {
+  "six_am_levels": {
+   "corr": 0.93,
+   "mean_abs_diff_bikes": 1.7,
+   "sum_sepoct": 814,
+   "sum_november": 786
+  },
+  "three_am_levels": {
+   "corr": 0.94,
+   "mean_abs_diff_bikes": 1.8
+  },
+  "station_hour_empty_share_corr": 0.89,
+  "station_hour_full_share_corr": 0.73
+ }
+}

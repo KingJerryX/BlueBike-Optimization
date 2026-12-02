@@ -32,7 +32,7 @@ def main():
     OUT.mkdir(exist_ok=True)
 
     targets = stations[["short_name", "name", "docks"]].copy()
-    targets["observed_3am_median"] = inputs["start_inventory"]
+    targets["observed_3am_median"] = inputs["night_median"]
     targets["observed_6am_weekday_median"] = inputs["lyft_morning"]
     targets["half_full"] = stations.docks.to_numpy() // 2
     for kind in ("weekday", "weekend"):

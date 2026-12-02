@@ -1,102 +1,102 @@
 short_name,name,docks,observed_3am_median,observed_6am_weekday_median,half_full,target_weekday_deterministic,target_weekday_stochastic,target_weekday_robust,target_weekday_deterministic-corrected,target_weekday_stochastic-corrected,target_weekday_robust-corrected,target_weekend_deterministic,target_weekend_stochastic,target_weekend_robust,target_weekend_deterministic-corrected,target_weekend_stochastic-corrected,target_weekend_robust-corrected
-M32002,One Kendall Square at Hampshire St / Portland St,19,1,2,9,3,2,9,3,2,10,8,8,9,13,11,16
-M32003,One Broadway / Kendall Sq at Main St / 3rd St,23,0,0,11,0,0,3,0,0,0,6,5,8,9,8,11
-M32004,Kendall T,22,1,1,11,0,0,2,0,0,0,3,3,7,6,6,13
-M32005,MIT Stata Center at Vassar St / Main St,34,0,1,17,0,0,2,0,0,0,8,6,14,11,8,18
-M32006,MIT at Mass Ave / Amherst St,28,5,7,14,1,0,14,0,0,6,7,6,19,6,5,15
-M32007,Cambridge St - at Columbia St / Webster Ave,15,14,12,7,13,13,4,13,13,5,9,9,7,8,8,10
-M32009,Lafayette Square at Mass Ave / Main St / Columbia St,15,2,3,7,7,7,8,13,12,13,5,5,6,9,8,9
-M32011,Central Square at Mass Ave / Essex St,19,3,3,9,8,7,12,9,8,15,2,2,4,2,2,6
-M32012,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,16,6,8,8,10,9,9,12,10,12,5,5,7,4,4,7
-M32013,Cambridge Main Library at Broadway / Trowbridge St,19,12,6,9,8,7,9,4,4,5,8,8,9,5,5,9
-M32014,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,15,14,14,7,14,14,10,14,15,14,12,12,10,10,10,7
-M32015,Vassal Lane at Tobin VLUS,23,21,20,11,6,7,5,4,5,4,5,6,3,3,4,1
-M32016,Harvard Kennedy School at Bennett St / Eliot St,20,1,1,10,1,0,2,1,0,2,1,1,4,0,0,0
-M32017,Harvard Square at Brattle St / Eliot St,15,1,0,7,1,1,4,1,1,0,0,0,2,0,0,0
-M32018,Harvard Square at Mass Ave/ Dunster,19,1,1,9,1,1,6,1,1,0,1,1,2,1,1,0
-M32019,Cambridgeside Pl at Land Blvd,15,3,0,7,4,5,9,8,8,13,8,8,10,10,9,11
-M32020,Harvard Law School at Mass Ave / Jarvis St,19,0,0,9,2,2,8,3,3,5,7,8,9,5,6,11
-M32021,Harvard University Gund Hall at Quincy St / Kirkland St,15,0,2,7,0,0,2,0,0,0,2,2,3,1,1,1
-M32022,Lower Cambridgeport at Magazine St / Riverside Rd,18,16,15,9,16,16,10,16,16,7,10,9,11,9,8,13
-M32023,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,17,2,2,8,1,1,4,0,0,0,5,4,5,7,6,10
-M32024,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,17,14,10,8,12,13,9,11,12,3,15,15,13,14,14,14
-M32025,Linear Park - Mass. Ave. at Cameron Ave. ,19,8,12,9,12,12,10,14,14,13,10,10,10,8,9,6
-M32026,359 Broadway - Broadway at Fayette Street,23,21,16,11,23,23,19,23,23,23,19,20,18,19,20,22
-M32027,Binney St / Sixth St,16,0,4,8,0,0,2,0,0,1,5,5,3,7,8,5
-M32029,Porter Square Station,18,10,11,9,10,10,7,9,9,0,5,6,6,1,2,0
-M32030,Dana Park,19,15,15,9,18,18,11,19,19,18,13,13,12,10,11,10
-M32031,Danehy Park,16,7,8,8,9,9,8,9,9,8,6,5,6,6,6,5
-M32032,Kendall Street,15,0,1,7,2,1,4,1,0,2,4,4,3,5,6,3
-M32033,Alewife Station at Russell Field,22,7,8,11,6,5,8,5,5,8,7,7,6,4,6,3
-M32034,EF - North Point Park,22,9,13,11,10,9,12,8,7,12,10,10,11,7,8,7
-M32035,Rogers St & Land Blvd,17,0,0,8,4,3,7,5,4,8,6,5,4,5,5,2
-M32036,O'Neill Library,18,9,10,9,10,10,10,9,10,9,8,9,7,6,7,4
-M32037,Ames St at Main St,19,0,1,9,0,0,0,0,0,0,1,1,4,2,2,4
-M32038,Harvard University River Houses at DeWolfe St / Cowperthwaite St,18,13,11,9,14,13,12,13,13,12,11,11,12,10,9,12
-M32039,Lesley University,14,12,13,7,7,7,3,5,6,1,4,4,3,1,2,0
-M32040,University Park,19,1,2,9,5,4,8,7,6,13,6,5,7,14,12,15
-M32041,MIT Pacific St at Purrington St,18,11,8,9,18,18,18,18,18,18,17,17,14,17,17,16
-M32042,MIT Vassar St,52,38,36,26,50,50,40,50,50,50,48,48,36,50,49,50
-M32043,Mt Auburn,18,8,9,9,8,8,10,8,7,10,7,5,7,4,4,3
-M32044,Huron Ave At Vassal Lane,18,14,14,9,9,10,10,8,9,8,9,9,9,7,8,5
-M32045,Museum of Science,19,5,6,9,12,12,13,12,12,14,6,5,7,7,5,7
-M32046,Alewife MBTA at Steel Place,18,0,1,9,0,0,4,0,0,2,6,5,8,8,7,9
-M32047,Sidney Research Campus/Erie Street at Waverly,19,12,11,9,17,17,17,18,18,18,14,14,13,18,16,17
-M32048,Third at Binney,15,3,2,7,2,2,6,2,2,5,5,5,6,12,10,12
-M32049,Child Street at Brian P. Murphy Staircase,23,7,10,11,12,12,14,12,11,15,11,12,9,8,10,6
-M32050,Verizon Innovation Hub 10 Ware Street,19,11,8,9,8,8,9,7,7,9,4,4,3,4,4,4
-M32051,Fresh Pond Reservation,17,13,12,8,6,7,5,5,5,4,6,6,5,2,2,0
-M32052,Cambridge Dept. of Public Works -147 Hampshire St.,18,17,16,9,17,17,9,17,17,17,14,14,12,12,12,12
-M32053,One Memorial Drive,18,1,1,9,4,3,7,2,2,5,12,12,11,13,13,11
-M32054,699 Mt Auburn St,24,22,22,12,11,11,11,9,10,9,9,9,10,5,6,4
-M32055,Harvard St at Greene-Rose Heritage Park,19,9,8,9,17,16,18,18,18,18,15,14,15,14,14,16
-M32056,Mass Ave at Hadley/Walden,16,10,10,8,10,10,9,9,9,7,8,8,9,4,4,4
-M32057,Alpine Path at Concord Ave,18,13,12,9,6,7,5,5,6,4,5,6,4,4,4,1
-M32058,84 Cambridgepark Dr,27,6,6,13,6,8,5,5,7,5,7,9,5,5,6,3
-M32059,Ames St at Broadway,18,0,1,9,0,0,2,0,0,0,3,3,5,5,3,7
-M32060,700 Huron Ave,19,17,17,9,8,8,7,6,6,6,8,9,6,5,7,3
-M32061,Mass Ave at Albany St,18,0,1,9,1,1,6,1,1,3,4,3,9,5,4,6
-M32062,Inman Square at Springfield St.,25,20,19,12,23,23,14,25,25,16,16,17,15,12,13,11
-M32063,Sennott Park Broadway at Norfolk Street,19,15,14,9,18,18,17,18,18,18,15,14,16,13,13,14
-M32064,75 Binney St,17,2,2,8,7,6,11,7,6,11,9,8,10,8,7,7
-M32065,Kennedy-Longfellow School 158 Spring St,18,18,16,9,18,18,11,18,18,12,14,14,11,13,13,12
-M32066,Discovery Park - 30 Acorn Park Drive,23,17,16,11,9,10,8,8,9,8,9,11,7,7,8,4
-M32067,Berkshire Street at Cambridge Street,18,13,14,9,18,18,16,18,18,18,14,14,12,14,13,14
-M32068,Graham and Parks School – Linnaean St at Walker St,18,15,16,9,14,14,11,11,12,6,14,14,14,15,15,15
-M32069,Smith Pl at Wilson Rd,19,5,4,9,4,4,2,3,3,2,2,3,1,1,2,0
-M32070,MIT Carleton St at Amherst St,26,0,0,13,1,1,5,1,1,1,17,15,22,23,21,23
-M32071,MIT Hayward St at Amherst St,27,0,0,13,1,0,5,1,0,0,12,10,16,18,16,20
-M32072,Galileo Galilei Way at Main Street,19,0,0,9,0,0,1,0,0,0,5,4,7,9,8,10
-M32073,955 Mass Ave,18,13,12,9,16,16,12,17,17,17,11,11,11,11,10,10
-M32074,Concord Ave at Spinelli Place,17,8,8,8,6,6,5,5,5,4,3,4,2,2,3,0
-M32075,Danehy Park at New Street,19,13,14,9,7,8,8,6,6,6,4,4,4,2,3,1
-M32076,Old Morse Park at Putnam Ave,15,13,13,7,15,14,8,15,15,14,13,13,12,14,13,14
-M32077,Cambridge Crossing at North First Street,22,8,8,11,12,12,13,14,13,14,8,8,9,9,9,9
-M32078,Galileo Galilei Way at Fulkerson St/Binney St,19,0,0,9,0,0,3,0,0,1,6,6,4,4,5,2
-M32079,Raymond Park at Walden St,19,12,13,9,12,13,11,12,13,12,9,11,9,10,12,7
-M32080,Main Street/Albany Street/Technology Square,22,0,2,11,0,0,1,0,0,0,9,7,11,13,11,15
-M32081,Gore Street at Lambert Street,19,15,15,9,17,17,11,18,18,16,13,13,13,12,12,14
-M32082,Broad Canal Way at Third Street,19,0,1,9,1,1,4,1,0,1,6,5,7,14,13,14
-M32083,John Ahern Field at Kennedy-Longfellow School,19,11,12,9,15,15,15,17,16,18,11,12,11,12,13,11
-M32084,87-101 Cambridgepark Drive,23,6,6,11,5,6,4,4,5,3,4,5,2,3,3,1
-M32085,Mass Ave/Lafayette Square,12,2,1,6,7,7,5,11,11,11,5,4,2,8,7,8
-M32086,Morgan Ave at North First St,23,7,7,11,15,15,16,18,17,20,13,14,15,12,13,15
-M32087,Church St,14,2,1,7,1,1,3,1,1,0,1,1,0,0,0,0
-M32088,55 Wheeler Street,21,14,14,10,13,13,12,13,13,12,10,11,10,7,9,6
-M32089,Moore Youth Center,15,11,10,7,14,14,11,14,14,14,9,9,8,9,9,11
-M32090,O'Brien Highway at First Street,19,5,8,9,8,8,8,11,11,13,10,10,8,9,11,7
-M32091,325 Binney St.,19,0,0,9,2,2,8,2,2,8,8,8,8,10,11,8
-M32092,Elevate at One Leighton,17,12,12,8,13,14,8,16,16,13,12,13,11,11,12,12
-M32093,101 Smith Place,23,6,5,11,3,4,2,2,3,1,3,3,1,2,2,0
-M32094,40 Thorndike St,18,13,12,9,16,16,14,17,17,15,14,14,13,14,14,15
-M32095,Lechmere Canal Park,27,9,7,13,11,11,14,11,10,16,9,10,8,6,8,4
-M32096,Craigie St at Brattle St/Sparks St,14,10,10,7,7,7,7,5,6,5,6,6,6,5,5,3
-M32097,125 Cambridgepark Dr,19,3,5,9,4,5,2,3,4,2,5,6,3,3,4,1
-M32098,Broad Canal Way North,15,0,0,7,1,1,3,0,0,0,6,6,5,11,10,9
-M32099,Center Plaza,25,0,1,12,4,1,6,0,0,0,2,2,1,2,3,1
-M32100,Rindge Field,15,5,4,7,5,6,4,5,5,4,4,5,3,3,3,1
-M32101,Hastings Square,19,12,14,9,15,16,12,17,17,16,12,11,13,12,11,12
-M32102,Donnelly Field,19,17,16,9,9,13,8,11,15,11,10,12,9,8,9,5
-M32103,Francis Ave at Bryant St,19,5,4,9,3,2,2,2,0,2,3,3,1,2,1,0
-M32104,Western Ave at Franklin St,15,6,6,7,0,0,0,0,0,0,0,0,0,0,0,0
-Z32998,Broadway at Kittie Knox Bike Path,22,0,0,11,0,0,2,0,0,0,4,4,2,10,10,8
+M32002,One Kendall Square at Hampshire St / Portland St,19,4,6,9,3,2,9,1,1,7,9,8,9,13,11,14
+M32003,One Broadway / Kendall Sq at Main St / 3rd St,23,1,1,11,0,0,3,0,0,0,6,5,7,7,7,9
+M32004,Kendall T,23,0,0,11,0,0,3,1,0,1,4,3,7,6,6,15
+M32005,MIT Stata Center at Vassar St / Main St,34,0,1,17,0,0,1,0,0,0,8,5,13,9,6,16
+M32006,MIT at Mass Ave / Amherst St,26,3,6,13,1,0,12,0,0,6,4,4,17,2,2,13
+M32007,Cambridge St - at Columbia St / Webster Ave,15,13,12,7,13,13,4,14,14,6,8,9,6,9,10,8
+M32009,Lafayette Square at Mass Ave / Main St / Columbia St,15,1,3,7,7,7,8,12,10,13,5,4,6,8,7,11
+M32011,Central Square at Mass Ave / Essex St,18,4,6,9,7,7,12,9,8,13,2,2,4,2,2,4
+M32012,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,16,8,10,8,10,9,10,11,10,12,4,4,6,4,4,5
+M32013,Cambridge Main Library at Broadway / Trowbridge St,19,8,6,9,7,7,9,6,5,11,8,9,9,8,8,10
+M32014,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,15,13,13,7,14,14,10,14,15,14,12,12,10,13,12,11
+M32015,Vassal Lane at Tobin VLUS,24,16,15,12,5,7,5,5,6,4,5,6,3,4,5,2
+M32016,Harvard Kennedy School at Bennett St / Eliot St,22,0,1,11,1,0,3,1,0,1,2,2,6,1,1,0
+M32017,Harvard Square at Brattle St / Eliot St,15,0,0,7,1,1,3,1,1,3,1,1,4,1,1,0
+M32018,Harvard Square at Mass Ave/ Dunster,18,1,2,9,1,0,5,1,0,0,1,1,3,1,1,0
+M32019,Cambridgeside Pl at Land Blvd,15,4,3,7,4,5,8,4,4,8,8,8,10,9,9,11
+M32020,Harvard Law School at Mass Ave / Jarvis St,19,3,3,9,2,2,7,2,2,1,7,7,9,6,6,8
+M32021,Harvard University Gund Hall at Quincy St / Kirkland St,15,0,0,7,0,0,1,0,0,0,2,2,4,2,2,4
+M32022,Lower Cambridgeport at Magazine St / Riverside Rd,18,16,17,9,16,16,9,16,15,7,9,9,9,8,8,5
+M32023,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,16,2,2,8,1,0,3,0,0,1,5,4,6,5,4,8
+M32024,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,17,14,13,8,12,13,9,13,13,9,15,14,13,14,14,12
+M32025,Linear Park - Mass. Ave. at Cameron Ave. ,19,15,15,9,12,13,11,12,12,10,10,10,10,8,9,8
+M32026,359 Broadway - Broadway at Fayette Street,23,20,18,11,23,23,19,23,23,23,18,19,18,19,19,19
+M32027,Binney St / Sixth St,16,1,3,8,0,0,1,0,0,1,5,6,4,6,7,4
+M32029,Porter Square Station,19,13,13,9,9,10,7,9,10,3,5,6,6,3,4,3
+M32030,Dana Park,19,18,16,9,18,18,11,18,18,15,13,13,12,13,13,12
+M32031,Danehy Park,17,13,14,8,9,10,9,8,9,8,6,6,7,5,5,5
+M32032,Kendall Street,15,0,1,7,1,1,4,1,1,3,4,5,3,6,7,4
+M32033,Alewife Station at Russell Field,23,6,6,11,6,5,8,5,5,8,8,9,7,8,10,6
+M32034,EF - North Point Park,23,10,10,11,10,9,12,9,8,12,9,10,10,9,9,9
+M32035,Rogers St & Land Blvd,19,2,2,9,5,4,8,5,4,8,7,6,5,6,6,5
+M32036,O'Neill Library,18,11,12,9,10,11,10,9,10,10,8,9,7,7,8,6
+M32037,Ames St at Main St,18,0,3,9,0,0,0,0,0,0,1,1,4,2,2,6
+M32038,Harvard University River Houses at DeWolfe St / Cowperthwaite St,18,12,10,9,14,13,11,15,14,15,11,11,11,9,10,7
+M32039,Lesley University,15,11,10,7,7,7,3,7,7,1,4,4,3,3,4,1
+M32040,University Park,18,2,2,9,5,5,9,7,6,12,6,5,7,9,6,12
+M32041,MIT Pacific St at Purrington St,18,17,15,9,18,17,18,17,18,17,17,17,15,16,17,16
+M32042,MIT Vassar St,52,50,49,26,50,50,38,49,50,48,46,47,33,49,47,40
+M32043,Mt Auburn,19,10,11,9,8,8,10,7,7,9,7,5,7,6,4,5
+M32044,Huron Ave At Vassal Lane,19,14,14,9,10,10,10,9,10,10,9,10,9,8,9,7
+M32045,Museum of Science,19,9,10,9,12,12,14,11,12,12,5,4,5,3,3,3
+M32046,Alewife MBTA at Steel Place,19,1,2,9,0,0,5,0,0,4,6,5,8,6,5,7
+M32047,Sidney Research Campus/Erie Street at Waverly,18,17,16,9,17,16,17,17,17,17,14,14,12,17,15,17
+M32048,Third at Binney,14,2,2,7,2,2,4,1,1,3,5,5,5,6,6,8
+M32049,Child Street at Brian P. Murphy Staircase,23,8,8,11,13,12,15,12,12,16,12,13,10,10,12,9
+M32050,Verizon Innovation Hub 10 Ware Street,19,6,6,9,8,8,9,8,8,11,4,4,4,4,4,3
+M32051,Fresh Pond Reservation,17,8,9,8,6,7,5,6,6,5,7,6,5,6,5,4
+M32052,Cambridge Dept. of Public Works -147 Hampshire St.,19,17,16,9,18,18,10,18,18,17,13,14,12,13,14,12
+M32053,One Memorial Drive,19,1,0,9,3,2,6,2,1,5,11,12,10,11,12,9
+M32054,699 Mt Auburn St,24,18,18,12,11,12,11,9,10,9,10,10,10,5,5,5
+M32055,Harvard St at Greene-Rose Heritage Park,19,13,10,9,17,16,19,17,16,18,15,14,14,15,14,16
+M32056,Mass Ave at Hadley/Walden,18,13,13,9,10,11,10,10,10,10,9,9,10,8,8,9
+M32057,Alpine Path at Concord Ave,19,11,11,9,6,7,5,5,6,4,6,7,4,5,6,3
+M32058,84 Cambridgepark Dr,26,7,9,13,6,8,5,6,7,4,5,6,3,5,5,3
+M32059,Ames St at Broadway,18,0,2,9,0,0,2,0,0,0,4,3,5,4,3,7
+M32060,700 Huron Ave,18,14,14,9,7,8,7,6,7,6,7,9,5,6,7,4
+M32061,Mass Ave at Albany St,17,1,1,8,1,0,4,1,0,1,3,2,8,1,1,5
+M32062,Inman Square at Springfield St.,23,20,18,11,22,22,11,23,23,14,15,16,14,15,15,13
+M32063,Sennott Park Broadway at Norfolk Street,19,17,17,9,18,18,18,18,18,18,15,15,16,15,15,16
+M32064,75 Binney St,18,4,5,9,7,6,12,7,6,11,9,8,10,9,8,10
+M32065,Kennedy-Longfellow School 158 Spring St,19,18,16,9,19,19,12,19,19,14,14,14,12,13,13,10
+M32066,Discovery Park - 30 Acorn Park Drive,23,13,13,11,9,10,8,8,9,7,8,9,6,7,8,5
+M32067,Berkshire Street at Cambridge Street,17,17,16,8,17,17,15,17,17,17,14,14,12,13,12,13
+M32068,Graham and Parks School – Linnaean St at Walker St,18,13,14,9,14,14,12,15,14,13,14,14,14,14,14,15
+M32069,Smith Pl at Wilson Rd,19,5,6,9,4,4,3,3,4,2,2,2,1,2,2,0
+M32070,MIT Carleton St at Amherst St,27,0,0,13,1,1,5,1,0,1,17,15,23,18,16,23
+M32071,MIT Hayward St at Amherst St,26,0,0,13,0,0,3,0,0,0,11,8,14,12,10,16
+M32072,Galileo Galilei Way at Main Street,19,0,0,9,0,0,1,0,0,0,4,4,6,6,5,9
+M32073,955 Mass Ave,19,12,12,9,17,16,12,18,18,17,12,11,11,14,13,14
+M32074,Concord Ave at Spinelli Place,18,10,10,9,6,6,5,5,5,4,4,4,2,3,4,1
+M32075,Danehy Park at New Street,18,11,10,9,8,8,9,7,7,8,4,4,4,3,3,2
+M32076,Old Morse Park at Putnam Ave,15,15,14,7,15,15,8,15,15,15,13,12,11,13,12,13
+M32077,Cambridge Crossing at North First Street,22,8,7,11,13,13,14,16,16,18,9,8,9,8,8,9
+M32078,Galileo Galilei Way at Fulkerson St/Binney St,19,0,1,9,0,0,3,0,0,0,7,7,5,9,11,8
+M32079,Raymond Park at Walden St,19,12,13,9,13,13,12,12,13,12,9,10,8,8,10,7
+M32080,Main Street/Albany Street/Technology Square,23,0,1,11,0,0,1,0,0,0,9,8,12,11,10,15
+M32081,Gore Street at Lambert Street,19,18,16,9,17,17,12,18,18,10,13,13,13,12,11,11
+M32082,Broad Canal Way at Third Street,19,1,0,9,1,1,4,1,0,0,6,5,7,10,10,12
+M32083,John Ahern Field at Kennedy-Longfellow School,18,11,11,9,15,15,15,17,16,17,11,12,11,11,11,10
+M32084,87-101 Cambridgepark Drive,23,3,4,11,5,6,4,4,5,3,4,5,3,4,5,2
+M32085,Mass Ave/Lafayette Square,13,4,4,6,7,7,6,11,10,12,5,4,4,7,5,7
+M32086,Morgan Ave at North First St,23,9,9,11,15,14,16,16,15,19,13,13,14,12,13,14
+M32087,Church St,15,0,1,7,1,1,3,1,1,0,1,1,1,1,1,0
+M32088,55 Wheeler Street,22,18,18,11,13,13,12,12,13,12,10,11,9,8,9,7
+M32089,Moore Youth Center,14,14,14,7,13,13,10,13,13,10,10,10,9,8,8,4
+M32090,O'Brien Highway at First Street,19,4,3,9,8,8,9,10,10,10,10,11,8,9,10,7
+M32091,325 Binney St.,19,3,2,9,2,2,8,1,1,6,9,9,8,10,10,9
+M32092,Elevate at One Leighton,17,13,12,8,14,14,8,16,16,13,12,13,12,12,13,12
+M32093,101 Smith Place,23,7,7,11,3,3,1,2,3,1,3,3,2,3,3,1
+M32094,40 Thorndike St,19,16,14,9,16,16,14,17,17,15,14,14,13,13,13,12
+M32095,Lechmere Canal Park,27,4,4,13,11,10,14,10,10,15,9,10,9,9,10,8
+M32096,Craigie St at Brattle St/Sparks St,15,9,11,7,8,8,8,6,7,7,6,6,6,5,6,4
+M32097,125 Cambridgepark Dr,19,3,3,9,4,4,2,3,4,2,5,6,3,5,6,3
+M32098,Broad Canal Way North,15,0,0,7,1,0,3,0,0,1,6,6,5,10,9,9
+M32099,Center Plaza,24,0,1,12,2,1,4,1,0,2,2,2,1,3,4,2
+M32100,Rindge Field,15,4,5,7,5,6,4,4,5,3,5,5,3,4,4,2
+M32101,Hastings Square,19,15,16,9,16,16,13,17,17,15,13,12,14,12,11,14
+M32102,Donnelly Field,19,12,11,9,10,14,11,13,17,13,11,13,11,12,14,12
+M32103,Francis Ave at Bryant St,19,12,12,9,3,3,2,3,1,1,3,4,2,3,3,1
+M32104,Western Ave at Franklin St,15,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0
+Z32998,Broadway at Kittie Knox Bike Path,22,0,1,11,0,0,2,0,0,0,4,4,3,5,5,3

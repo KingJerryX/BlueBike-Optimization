@@ -1,0 +1,292 @@
+{
+ "inputs": {
+  "old": {
+   "train_days": 47,
+   "train_weekdays": 34,
+   "train_weekend_days": 13,
+   "bikes": 830,
+   "docks": 1959,
+   "start_inventory_sum": 789,
+   "six_am_levels_sum": 786,
+   "weekday_pickup_correction": 0.156,
+   "weekday_dropoff_correction": 0.111
+  },
+  "rebuild": {
+   "train_days": 37,
+   "train_weekdays": 26,
+   "train_weekend_days": 11,
+   "bikes": 830,
+   "docks": 1969,
+   "start_inventory_sum": 796,
+   "six_am_levels_sum": 843,
+   "weekday_pickup_correction": 0.143,
+   "weekday_dropoff_correction": 0.095
+  }
+ },
+ "failures_per_day": {
+  "greedy-1": {
+   "rebuild": 753.9,
+   "weekday": 965.6,
+   "weekend": 224.8,
+   "old": 758.4
+  },
+  "greedy-2": {
+   "rebuild": 645.0,
+   "weekday": 824.1,
+   "weekend": 197.2,
+   "old": 650.6
+  },
+  "greedy-2-plus-midday": {
+   "rebuild": 637.5,
+   "weekday": 811.8,
+   "weekend": 201.8,
+   "old": 620.3
+  },
+  "greedy-3": {
+   "rebuild": 652.0,
+   "weekday": 835.9,
+   "weekend": 192.2,
+   "old": 646.9
+  },
+  "greedy-4": {
+   "rebuild": 623.3,
+   "weekday": 799.6,
+   "weekend": 182.5,
+   "old": 620.4
+  },
+  "greedy-half-1": {
+   "rebuild": 885.6,
+   "weekday": 1106.9,
+   "weekend": 332.2,
+   "old": 873.0
+  },
+  "greedy-half-2": {
+   "rebuild": 982.2,
+   "weekday": 1240.2,
+   "weekend": 337.2,
+   "old": 951.3
+  },
+  "greedy-half-3": {
+   "rebuild": 1059.6,
+   "weekday": 1350.3,
+   "weekend": 333.0,
+   "old": 1062.4
+  },
+  "greedy-half-4": {
+   "rebuild": 1061.2,
+   "weekday": 1350.6,
+   "weekend": 337.8,
+   "old": 1067.3
+  },
+  "mip-1": {
+   "rebuild": 655.2,
+   "weekday": 843.3,
+   "weekend": 185.0,
+   "old": 658.2
+  },
+  "mip-1-plus-midday": {
+   "rebuild": 596.6,
+   "weekday": 765.1,
+   "weekend": 175.5,
+   "old": 614.6
+  },
+  "mip-2": {
+   "rebuild": 624.9,
+   "weekday": 808.1,
+   "weekend": 167.0,
+   "old": 636.2
+  },
+  "mip-2-capacity-10": {
+   "rebuild": 626.3,
+   "weekday": 808.0,
+   "weekend": 172.0,
+   "old": 631.4
+  },
+  "mip-2-capacity-30": {
+   "rebuild": 622.4,
+   "weekday": 804.6,
+   "weekend": 167.0,
+   "old": 634.3
+  },
+  "mip-2-corrected": {
+   "rebuild": 639.2,
+   "weekday": 822.6,
+   "weekend": 180.8,
+   "old": 652.4
+  },
+  "mip-2-plus-midday": {
+   "rebuild": 549.5,
+   "weekday": 703.4,
+   "weekend": 164.8,
+   "old": 560.3
+  },
+  "mip-3": {
+   "rebuild": 614.6,
+   "weekday": 795.4,
+   "weekend": 162.5,
+   "old": 614.4
+  },
+  "mip-4": {
+   "rebuild": 615.8,
+   "weekday": 796.7,
+   "weekend": 163.5,
+   "old": 613.2
+  },
+  "none": {
+   "rebuild": 833.8,
+   "weekday": 1055.4,
+   "weekend": 279.8,
+   "old": 831.6
+  },
+  "reset-actual": {
+   "rebuild": 594.9,
+   "weekday": 726.5,
+   "weekend": 266.0,
+   "old": null
+  },
+  "reset-deterministic": {
+   "rebuild": 610.9,
+   "weekday": 786.1,
+   "weekend": 172.8,
+   "old": 609.6
+  },
+  "reset-deterministic-corrected": {
+   "rebuild": 627.8,
+   "weekday": 807.7,
+   "weekend": 178.0,
+   "old": 637.4
+  },
+  "reset-half": {
+   "rebuild": 1036.5,
+   "weekday": 1318.3,
+   "weekend": 332.0,
+   "old": 1034.2
+  },
+  "reset-lyft": {
+   "rebuild": 648.4,
+   "weekday": 798.3,
+   "weekend": 273.5,
+   "old": 633.6
+  },
+  "reset-robust": {
+   "rebuild": 733.6,
+   "weekday": 939.1,
+   "weekend": 219.8,
+   "old": 743.0
+  },
+  "reset-robust-corrected": {
+   "rebuild": 689.5,
+   "weekday": 869.8,
+   "weekend": 238.8,
+   "old": 727.4
+  },
+  "reset-rule": {
+   "rebuild": 718.7,
+   "weekday": 902.0,
+   "weekend": 260.5,
+   "old": null
+  },
+  "reset-stochastic": {
+   "rebuild": 603.8,
+   "weekday": 774.2,
+   "weekend": 177.8,
+   "old": 599.9
+  },
+  "reset-stochastic-bikes-120pct": {
+   "rebuild": 635.4,
+   "weekday": 817.4,
+   "weekend": 180.5,
+   "old": 634.8
+  },
+  "reset-stochastic-bikes-80pct": {
+   "rebuild": 592.1,
+   "weekday": 742.1,
+   "weekend": 217.2,
+   "old": 589.0
+  },
+  "reset-stochastic-corrected": {
+   "rebuild": 615.0,
+   "weekday": 789.1,
+   "weekend": 179.8,
+   "old": 629.4
+  },
+  "reset-stochastic-corrected-plus-midday": {
+   "rebuild": 641.7,
+   "weekday": 817.0,
+   "weekend": 203.5,
+   "old": 701.5
+  },
+  "reset-stochastic-plus-midday": {
+   "rebuild": 489.4,
+   "weekday": 610.5,
+   "weekend": 186.8,
+   "old": 484.5
+  }
+ },
+ "paired_rebuild": {
+  "reset-stochastic vs reset-actual": {
+   "a_better_days": 6,
+   "b_better_days": 8,
+   "mean_diff": 8.9,
+   "weekday_diff": 47.7,
+   "weekend_diff": -88.2
+  },
+  "reset-stochastic vs reset-lyft": {
+   "a_better_days": 12,
+   "b_better_days": 2,
+   "mean_diff": -44.6,
+   "weekday_diff": -24.1,
+   "weekend_diff": -95.8
+  },
+  "reset-stochastic vs none": {
+   "a_better_days": 14,
+   "b_better_days": 0,
+   "mean_diff": -230.0,
+   "weekday_diff": -281.2,
+   "weekend_diff": -102.0
+  },
+  "reset-stochastic vs reset-rule": {
+   "a_better_days": 14,
+   "b_better_days": 0,
+   "mean_diff": -114.9,
+   "weekday_diff": -127.8,
+   "weekend_diff": -82.8
+  },
+  "reset-stochastic vs reset-deterministic": {
+   "a_better_days": 10,
+   "b_better_days": 4,
+   "mean_diff": -7.1,
+   "weekday_diff": -11.9,
+   "weekend_diff": 5.0
+  },
+  "reset-stochastic-corrected vs reset-stochastic": {
+   "a_better_days": 3,
+   "b_better_days": 10,
+   "mean_diff": 11.2,
+   "weekday_diff": 14.9,
+   "weekend_diff": 2.0
+  },
+  "reset-stochastic-plus-midday vs reset-actual": {
+   "a_better_days": 14,
+   "b_better_days": 0,
+   "mean_diff": -105.5,
+   "weekday_diff": -116.0,
+   "weekend_diff": -79.2
+  },
+  "mip-2-plus-midday vs reset-actual": {
+   "a_better_days": 10,
+   "b_better_days": 4,
+   "mean_diff": -45.4,
+   "weekday_diff": -23.1,
+   "weekend_diff": -101.2
+  },
+  "mip-2 vs reset-actual": {
+   "a_better_days": 6,
+   "b_better_days": 8,
+   "mean_diff": 30.0,
+   "weekday_diff": 81.6,
+   "weekend_diff": -99.0
+  }
+ },
+ "missing_experiments": []
+}

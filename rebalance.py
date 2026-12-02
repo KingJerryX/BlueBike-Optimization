@@ -4,12 +4,17 @@ greedy benchmark, and a trip-replay simulator.
     python rebalance.py            # every experiment, in parallel -> results/*.csv
     python rebalance.py --selftest
 
-Inputs: data/trips/202609 + 202610 trip files (python demand.py --months 202609-202610 downloads them)
-and the GBFS logs in data/station_status + data/station_information.
-Train = service days Sep 1 - Oct 17 2026, test = Oct 18 - Oct 31. A service day runs 3:00 a.m. to 3:00 a.m.;
+Inputs: data/trips/202609 + 202610 trip files (python demand.py --months 202609-202610 downloads them),
+station status from the public Sep-Oct snapshot archive in data/status_archive (see its README), and station
+locations from data/station_information.
+Train = service days Sep 11 - Oct 17 2026 (Sep 11 is the archive's first day with steady coverage), test = Oct 18 - Oct 31.
+With BLUEBIKES_STATUS=november in the environment, station status comes from our own November GBFS logs instead
+(data/station_status) and train starts Sep 1: the basis of results_nov25/. That mode writes to
+model_inputs_november.pkl and results_november/. A service day runs 3:00 a.m. to 3:00 a.m.;
 the overnight shift's moves are applied at 3:00 a.m. (0.6% of Cambridge pickups happen 2-4 a.m.).
 """
 import glob
+import os
 import pickle
 import sys
 import time
@@ -23,7 +28,10 @@ from scipy.optimize import Bounds, LinearConstraint, milp
 from scipy.sparse import coo_matrix
 
 DATA = Path(__file__).parent / "data"
-RESULTS = Path(__file__).parent / "results"
+ARCHIVE = os.environ.get("BLUEBIKES_STATUS") != "november"
+RESULTS = Path(__file__).parent / ("results" if ARCHIVE else "results_november")
+INPUTS = DATA / ("model_inputs.pkl" if ARCHIVE else "model_inputs_november.pkl")
+FIRST_DAY = pd.Timestamp("2026-09-11" if ARCHIVE else "2026-09-01")
 DAY_START_HOUR = 3
 TEST_START = pd.Timestamp("2026-10-18")
 DETOUR_FACTOR = 1.3           # straight line -> road distance
@@ -39,10 +47,14 @@ HOLIDAYS = {"2026-11-26", "2026-11-27"}   # Thanksgiving and the day after: atyp
 
 # ---------------------------------------------------------------- data
 def load_status_logs():
-    logs = pd.concat([pd.read_csv(p) for p in glob.glob(str(DATA / "station_status" / "*.csv"))], ignore_index=True)
-    logs = logs[logs.region_id == 8].copy()
-    logs["short_name"] = logs.short_name.str.strip()
-    logs["local_time"] = pd.to_datetime(logs.snapshot_local.str[:19])
+    if ARCHIVE:  # Cambridge rows of the archive, one snapshot about every 12 minutes
+        logs = pd.read_csv(DATA / "status_archive" / "cambridge_snapshots.csv.gz", parse_dates=["t"]).rename(columns={"t": "local_time"})
+        logs = logs[logs.local_time >= FIRST_DAY + pd.Timedelta(hours=DAY_START_HOUR)].copy()
+    else:
+        logs = pd.concat([pd.read_csv(p) for p in glob.glob(str(DATA / "station_status" / "*.csv"))], ignore_index=True)
+        logs = logs[logs.region_id == 8].copy()
+        logs["short_name"] = logs.short_name.str.strip()
+        logs["local_time"] = pd.to_datetime(logs.snapshot_local.str[:19])
     service_date = (logs.local_time - pd.Timedelta(hours=DAY_START_HOUR)).dt.strftime("%Y-%m-%d")
     logs = logs[~service_date.isin(HOLIDAYS)].copy()
     logs["service_hour"] = (logs.local_time.dt.hour - DAY_START_HOUR) % 24
@@ -69,7 +81,7 @@ def load_trips(station_names):
     trips["start"] = pd.to_datetime(trips.started_at, format="mixed")
     trips["end"] = pd.to_datetime(trips.ended_at, format="mixed")
     trips["service_day"] = (trips.start - pd.Timedelta(hours=DAY_START_HOUR)).dt.normalize()
-    return trips[trips.service_day >= pd.Timestamp("2026-09-01")]
+    return trips[trips.service_day >= FIRST_DAY]
 
 
 def day_type(day):
@@ -374,7 +386,9 @@ def simulate(test_trips, stations, start_inventory, policy, days, shifts):
 
 # ---------------------------------------------------------------- inputs
 def build_inputs():
-    logs = load_status_logs()
+    all_logs = load_status_logs()
+    # the archive overlaps the test days, so fit only on snapshots before them; the November logs are all after
+    logs = all_logs[all_logs.local_time < TEST_START + pd.Timedelta(hours=DAY_START_HOUR)] if ARCHIVE else all_logs
     stations = load_stations(logs)
     trips = load_trips(set(stations.short_name))
     train_days = sorted(d for d in trips.service_day.unique() if d < TEST_START)
@@ -399,9 +413,17 @@ def build_inputs():
     night = bikes_by_snapshot[bikes_by_snapshot.index.hour == DAY_START_HOUR]
     morning = bikes_by_snapshot[(bikes_by_snapshot.index.hour == 6) & (bikes_by_snapshot.index.weekday < 5)]
     as_levels = lambda frame: frame.median().reindex(stations.short_name).fillna(0).round().clip(0, stations.docks.values).astype(int).to_numpy()
+    actual_3am = {}
+    if ARCHIVE:  # the real inventory at 3 a.m. on each test day (first snapshot in that hour)
+        snapshots = all_logs.pivot_table(index="local_time", columns="short_name", values="num_bikes_available")
+        for day in test_days:
+            hour = snapshots[(snapshots.index >= day + pd.Timedelta(hours=DAY_START_HOUR))
+                             & (snapshots.index < day + pd.Timedelta(hours=DAY_START_HOUR + 1))]
+            actual_3am[day] = as_levels(hour.iloc[:1])
     return dict(stations=stations, test_trips=trips[trips.service_day >= TEST_START], test_days=test_days,
-                train_days=train_days, curves=curves, total_bikes=int(night.sum(axis=1).median()),
-                start_inventory=as_levels(night), lyft_morning=as_levels(morning),
+                train_days=train_days, curves=curves, total_bikes=int(night.sum(axis=1).median()), actual_3am=actual_3am,
+                night_median=as_levels(night),
+                start_inventory=actual_3am[test_days[0]] if ARCHIVE else as_levels(night), lyft_morning=as_levels(morning),
                 pickups=pickups, dropoffs=dropoffs, pickup_factor=pickup_factor, dropoff_factor=dropoff_factor,
                 weekend_factors=factors["weekend"])
 
@@ -450,6 +472,8 @@ def make_policy(inputs, method, trucks=0, truck_capacity=20, curve_kind="stochas
         if method == "reset":
             if curve_kind == "rule":
                 return rule_levels(inputs)
+            if curve_kind == "actual":
+                return inputs["actual_3am"][day]
             return docks // 2 if curve_kind == "half" else (inputs["lyft_morning"] if curve_kind == "lyft" else targets(kind, shift_name, int(inventory.sum())))
         if method == "greedy-half":
             return greedy_routes(inventory, docks // 2, travel[shift_name], trucks, truck_capacity, shift["minutes"])
@@ -470,6 +494,7 @@ EXPERIMENTS = {
     "reset-half": dict(method="reset", curve_kind="half"),
     "reset-lyft": dict(method="reset", curve_kind="lyft"),
     "reset-rule": dict(method="reset", curve_kind="rule"),
+    **({"reset-actual": dict(method="reset", curve_kind="actual")} if ARCHIVE else {}),  # the real 3 a.m. inventory each day
     **{f"reset-{kind}": dict(method="reset", curve_kind=kind)
        for kind in ("deterministic", "stochastic", "robust", "deterministic-corrected", "stochastic-corrected", "robust-corrected")},
     "reset-stochastic-corrected-plus-midday": dict(method="reset", curve_kind="stochastic-corrected", shifts=("overnight", "midday")),
@@ -488,7 +513,7 @@ EXPERIMENTS = {
 
 
 def run_experiment(name):
-    with open(DATA / "model_inputs.pkl", "rb") as f:
+    with open(INPUTS, "rb") as f:
         inputs = pickle.load(f)
     settings = dict(EXPERIMENTS[name])
     scale = settings.pop("total_bikes_scale", 1.0)
@@ -506,7 +531,7 @@ def run_experiment(name):
 def main():
     RESULTS.mkdir(exist_ok=True)
     inputs = build_inputs()
-    with open(DATA / "model_inputs.pkl", "wb") as f:
+    with open(INPUTS, "wb") as f:
         pickle.dump(inputs, f)
     print(f"inputs ready: {len(inputs['stations'])} stations, {inputs['total_bikes']} bikes overnight", flush=True)
     pending = [name for name in EXPERIMENTS if "--rerun" in sys.argv or not (RESULTS / f"{name}.csv").exists()]

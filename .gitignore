@@ -1,3 +1,6 @@
 __pycache__/
 data/trips/
-data/model_inputs.pkl
+data/model_inputs*.pkl
+data/status_archive/*.parquet
+notes/**/*.pkl
+notes/**/*.log
