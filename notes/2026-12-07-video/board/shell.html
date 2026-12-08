@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Options board</title>
+<!--
+  Desidex options board shell. Copy this file out of the plugin, then replace
+  the <template> elements at the bottom. Nothing else needs editing.
+
+  One <template class="opt" data-name="..." data-note="..."> per option, holding
+  that option's own <style> and markup. Each becomes its own <iframe srcdoc>,
+  so no look can leak into the next.
+  <template id="base"> (optional) is put in front of every option: build the
+  current pick there and make each variation a small override.
+
+  Inside an option:
+    html.play ...   motion goes under this class. The still frame is the
+                    finished state. The class is set on hover and at full size.
+    data-fit="0.9"  scales that element's font size so its text fills that
+                    share of the frame width (after fonts load).
+                    data-fit-h="220" caps its height in px.
+
+  Views: (none) the grid, desktop frames 1280x800 scaled down
+         #m     every option as a 390x700 phone frame, for one screenshot
+         #o3    option 3 at full size (also: click it)
+-->
+<style>
+  :root { color-scheme: light dark; --bg: #e9e9e9; --ink: #1c1c1c; --dim: #5c5c5c; --line: #c4c4c4; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1b1b1b; --ink: #ededed; --dim: #a3a3a3; --line: #3d3d3d; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; }
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 24px 16px; }
+  figure { margin: 0; }
+  .frame { position: relative; aspect-ratio: 1280 / 800; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .frame iframe { width: 1280px; height: 800px; border: 0; transform-origin: 0 0; }
+  .frame button { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; background: none; cursor: zoom-in; }
+  .frame button:focus-visible, #back:focus-visible { outline: 3px solid Highlight; outline-offset: -3px; }
+  figcaption { padding-top: 6px; color: var(--dim); }
+  figcaption b { color: var(--ink); }
+  #back { display: none; }
+  .m #grid { display: flex; flex-wrap: wrap; }
+  .m .frame { width: 392px; height: 702px; aspect-ratio: auto; }
+  .m .frame iframe { width: 390px; height: 700px; transform: none !important; }
+  .one { padding: 0; }
+  .one figure:not(.open), .one figcaption, .one .frame button { display: none; }
+  .one .frame { position: fixed; inset: 0; aspect-ratio: auto; border: 0; }
+  .one .frame iframe { width: 100%; height: 100%; transform: none !important; }
+  .one #back { display: block; position: fixed; z-index: 1; right: 12px; bottom: 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); font: inherit; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="grid"></div>
+<button id="back" type="button">Back to board</button>
+
+<script type="module">
+// A module, so it runs after the templates below are parsed.
+// FIT runs inside every frame: fits [data-fit] text to a share of the frame width.
+const FIT = `<script>
+const fit = () => document.querySelectorAll('[data-fit]').forEach(el => {
+  Object.assign(el.style, { display: 'inline-block', whiteSpace: 'nowrap', fontSize: '100px' });
+  let px = 100 * innerWidth * el.dataset.fit / el.offsetWidth;
+  if (el.dataset.fitH) px = Math.min(px, 100 * el.dataset.fitH / el.offsetHeight);
+  el.style.fontSize = px + 'px';
+});
+document.fonts.ready.then(fit); addEventListener('resize', fit);
+<\/script>`;
+
+const grid = document.getElementById('grid');
+const base = document.getElementById('base')?.innerHTML ?? '';
+const play = (frame, on) => frame.contentDocument?.documentElement.classList.toggle('play', on);
+
+const figures = [...document.querySelectorAll('template.opt')].map((t, i) => {
+  const n = String(i + 1).padStart(2, '0');
+  const fig = document.createElement('figure');
+  fig.innerHTML = `<div class="frame"><iframe title="Option ${n}"></iframe><button type="button"></button></div><figcaption></figcaption>`;
+  const frame = fig.querySelector('iframe'), btn = fig.querySelector('button'), cap = fig.querySelector('figcaption');
+  frame.srcdoc = `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>html,body{margin:0}</style>${base}${t.innerHTML}${FIT}`;
+  btn.setAttribute('aria-label', `Open option ${n}, ${t.dataset.name}, at full size`);
+  cap.append(Object.assign(document.createElement('b'), { textContent: `${n} ${t.dataset.name}` }), ` ${t.dataset.note ?? ''}`);
+  btn.onclick = () => { location.hash = 'o' + (i + 1); };
+  btn.onmouseenter = btn.onfocus = () => play(frame, true);
+  btn.onmouseleave = btn.onblur = () => play(frame, fig.classList.contains('open'));
+  frame.onload = () => play(frame, fig.classList.contains('open'));
+  new ResizeObserver(([e]) => { frame.style.transform = `scale(${e.contentRect.width / 1280})`; }).observe(fig.firstChild);
+  return grid.appendChild(fig);
+});
+
+function route() {
+  const open = +location.hash.slice(2) || 0, one = location.hash[1] === 'o' && figures[open - 1];
+  document.body.className = one ? 'one' : location.hash === '#m' ? 'm' : '';
+  figures.forEach(f => { f.classList.toggle('open', f === one); play(f.querySelector('iframe'), f === one); });
+}
+document.getElementById('back').onclick = () => { location.hash = ''; };
+addEventListener('hashchange', route); route();
+</script>
+
+<!-- Replace everything below with the real options: 10 to 20, real content. -->
+<template id="base">
+  <style>
+    body { display: grid; place-content: center; min-height: 100vh; text-align: center; font-family: Georgia, serif; }
+    h1 { margin: 0; transition: letter-spacing 600ms; }
+    html.play h1 { letter-spacing: 0.08em; }
+    @media (prefers-reduced-motion: reduce) { h1 { transition: none; } }
+  </style>
+  <h1 data-fit="0.7" data-fit-h="240">Sample name</h1>
+</template>
+<template class="opt" data-name="Reference" data-note="The current pick, unchanged."></template>
+<template class="opt" data-name="Night" data-note="Colour only: dark ground. Costs the paper feel.">
+  <style>body { background: #10131c; color: #f2efe6; }</style>
+</template>
+</body>
+</html>

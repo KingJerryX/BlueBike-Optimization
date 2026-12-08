@@ -1,0 +1,70 @@
+{
+ "overflow_weight": {
+  "1.0": {
+   "train": 630.7,
+   "train_returns": 410.9,
+   "test": 599.9,
+   "test_returns": 413.2,
+   "weekday_bikes_placed": 830
+  },
+  "1.5": {
+   "train": 624.8,
+   "train_returns": 387.0,
+   "test": 594.1,
+   "test_returns": 392.1,
+   "weekday_bikes_placed": 830
+  },
+  "2.0": {
+   "train": 619.6,
+   "train_returns": 356.7,
+   "test": 581.3,
+   "test_returns": 358.5,
+   "weekday_bikes_placed": 804
+  },
+  "3.0": {
+   "train": 634.0,
+   "train_returns": 313.1,
+   "test": 587.1,
+   "test_returns": 313.0,
+   "weekday_bikes_placed": 722
+  }
+ },
+ "coordinated": {
+  "w1.0-a0.0": {
+   "train": 504.7,
+   "train_returns": 269.2,
+   "test": 483.0,
+   "test_returns": 255.9
+  },
+  "w1.0-a0.5": {
+   "train": 505.6,
+   "train_returns": 268.6,
+   "test": 483.4,
+   "test_returns": 255.2
+  },
+  "w1.0-a1.0": {
+   "train": 507.2,
+   "train_returns": 268.5,
+   "test": 484.5,
+   "test_returns": 254.8
+  },
+  "w2.0-a0.0": {
+   "train": 541.4,
+   "train_returns": 191.9,
+   "test": 507.6,
+   "test_returns": 173.4
+  },
+  "w2.0-a0.5": {
+   "train": 544.2,
+   "train_returns": 188.5,
+   "test": 510.3,
+   "test_returns": 171.6
+  },
+  "w2.0-a1.0": {
+   "train": 547.3,
+   "train_returns": 186.4,
+   "test": 511.4,
+   "test_returns": 169.9
+  }
+ }
+}

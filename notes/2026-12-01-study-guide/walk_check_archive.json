@@ -1,0 +1,517 @@
+{
+ "radii_m": [
+  0,
+  300,
+  500
+ ],
+ "policies": {
+  "Do nothing": {
+   "0": {
+    "per_day": 833.8,
+    "failed_rentals": 215.1,
+    "failed_returns": 618.6,
+    "walks": 0.0,
+    "weekday": 1055.4,
+    "weekend": 279.8
+   },
+   "300": {
+    "per_day": 731.4,
+    "failed_rentals": 199.3,
+    "failed_returns": 532.1,
+    "walks": 109.8,
+    "weekday": 925.4,
+    "weekend": 246.2
+   },
+   "500": {
+    "per_day": 580.9,
+    "failed_rentals": 167.1,
+    "failed_returns": 413.9,
+    "walks": 425.7,
+    "weekday": 726.0,
+    "weekend": 218.2
+   }
+  },
+  "Half full (951 bikes)": {
+   "0": {
+    "per_day": 1036.5,
+    "failed_rentals": 269.1,
+    "failed_returns": 767.4,
+    "walks": 0.0,
+    "weekday": 1318.3,
+    "weekend": 332.0
+   },
+   "300": {
+    "per_day": 1006.7,
+    "failed_rentals": 229.5,
+    "failed_returns": 777.2,
+    "walks": 87.6,
+    "weekday": 1286.5,
+    "weekend": 307.2
+   },
+   "500": {
+    "per_day": 942.4,
+    "failed_rentals": 142.3,
+    "failed_returns": 800.1,
+    "walks": 253.8,
+    "weekday": 1212.4,
+    "weekend": 267.5
+   }
+  },
+  "Half full, 830 bikes": {
+   "0": {
+    "per_day": 933.3,
+    "failed_rentals": 329.9,
+    "failed_returns": 603.4,
+    "walks": 0.0,
+    "weekday": 1170.5,
+    "weekend": 340.2
+   },
+   "300": {
+    "per_day": 896.2,
+    "failed_rentals": 281.9,
+    "failed_returns": 614.4,
+    "walks": 100.2,
+    "weekday": 1131.2,
+    "weekend": 308.8
+   },
+   "500": {
+    "per_day": 821.2,
+    "failed_rentals": 180.6,
+    "failed_returns": 640.6,
+    "walks": 297.3,
+    "weekday": 1051.2,
+    "weekend": 246.2
+   }
+  },
+  "Rule of thumb": {
+   "0": {
+    "per_day": 718.7,
+    "failed_rentals": 257.5,
+    "failed_returns": 461.2,
+    "walks": 0.0,
+    "weekday": 902.0,
+    "weekend": 260.5
+   },
+   "300": {
+    "per_day": 682.1,
+    "failed_rentals": 209.3,
+    "failed_returns": 472.9,
+    "walks": 105.1,
+    "weekday": 869.2,
+    "weekend": 214.5
+   },
+   "500": {
+    "per_day": 613.9,
+    "failed_rentals": 113.4,
+    "failed_returns": 500.5,
+    "walks": 271.6,
+    "weekday": 801.5,
+    "weekend": 144.8
+   }
+  },
+  "Today's 6 a.m. levels": {
+   "0": {
+    "per_day": 648.4,
+    "failed_rentals": 226.6,
+    "failed_returns": 421.8,
+    "walks": 0.0,
+    "weekday": 798.3,
+    "weekend": 273.5
+   },
+   "300": {
+    "per_day": 605.1,
+    "failed_rentals": 174.8,
+    "failed_returns": 430.4,
+    "walks": 133.4,
+    "weekday": 756.8,
+    "weekend": 226.0
+   },
+   "500": {
+    "per_day": 532.8,
+    "failed_rentals": 90.1,
+    "failed_returns": 442.7,
+    "walks": 293.6,
+    "weekday": 681.6,
+    "weekend": 160.8
+   }
+  },
+  "Real 3 a.m. inventory": {
+   "0": {
+    "per_day": 594.9,
+    "failed_rentals": 245.9,
+    "failed_returns": 349.1,
+    "walks": 0.0,
+    "weekday": 726.5,
+    "weekend": 266.0
+   },
+   "300": {
+    "per_day": 557.4,
+    "failed_rentals": 202.4,
+    "failed_returns": 355.1,
+    "walks": 115.6,
+    "weekday": 686.2,
+    "weekend": 235.5
+   },
+   "500": {
+    "per_day": 487.4,
+    "failed_rentals": 122.4,
+    "failed_returns": 365.1,
+    "walks": 289.9,
+    "weekday": 616.7,
+    "weekend": 164.2
+   }
+  },
+  "Robust targets": {
+   "0": {
+    "per_day": 733.6,
+    "failed_rentals": 228.4,
+    "failed_returns": 505.2,
+    "walks": 0.0,
+    "weekday": 939.1,
+    "weekend": 219.8
+   },
+   "300": {
+    "per_day": 703.1,
+    "failed_rentals": 185.1,
+    "failed_returns": 518.1,
+    "walks": 96.4,
+    "weekday": 906.2,
+    "weekend": 195.5
+   },
+   "500": {
+    "per_day": 641.2,
+    "failed_rentals": 103.9,
+    "failed_returns": 537.4,
+    "walks": 247.2,
+    "weekday": 841.5,
+    "weekend": 140.5
+   }
+  },
+  "Deterministic targets": {
+   "0": {
+    "per_day": 610.9,
+    "failed_rentals": 184.3,
+    "failed_returns": 426.6,
+    "walks": 0.0,
+    "weekday": 786.1,
+    "weekend": 172.8
+   },
+   "300": {
+    "per_day": 577.8,
+    "failed_rentals": 145.7,
+    "failed_returns": 432.1,
+    "walks": 93.4,
+    "weekday": 750.6,
+    "weekend": 145.8
+   },
+   "500": {
+    "per_day": 516.9,
+    "failed_rentals": 77.4,
+    "failed_returns": 439.5,
+    "walks": 217.8,
+    "weekday": 684.3,
+    "weekend": 98.2
+   }
+  },
+  "Stochastic targets": {
+   "0": {
+    "per_day": 603.8,
+    "failed_rentals": 190.7,
+    "failed_returns": 413.1,
+    "walks": 0.0,
+    "weekday": 774.2,
+    "weekend": 177.8
+   },
+   "300": {
+    "per_day": 569.9,
+    "failed_rentals": 150.5,
+    "failed_returns": 419.4,
+    "walks": 97.9,
+    "weekday": 738.9,
+    "weekend": 147.2
+   },
+   "500": {
+    "per_day": 506.6,
+    "failed_rentals": 79.6,
+    "failed_returns": 427.0,
+    "walks": 226.6,
+    "weekday": 670.0,
+    "weekend": 98.2
+   }
+  },
+  "Stochastic + 10 a.m. shift": {
+   "0": {
+    "per_day": 489.4,
+    "failed_rentals": 233.7,
+    "failed_returns": 255.7,
+    "walks": 0.0,
+    "weekday": 610.5,
+    "weekend": 186.8
+   },
+   "300": {
+    "per_day": 448.6,
+    "failed_rentals": 185.3,
+    "failed_returns": 263.3,
+    "walks": 123.0,
+    "weekday": 565.3,
+    "weekend": 156.8
+   },
+   "500": {
+    "per_day": 392.1,
+    "failed_rentals": 118.0,
+    "failed_returns": 274.1,
+    "walks": 270.9,
+    "weekday": 503.4,
+    "weekend": 113.8
+   }
+  }
+ },
+ "paired_vs_stochastic": {
+  "Do nothing": {
+   "0": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -230.0
+   },
+   "300": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -161.5
+   },
+   "500": {
+    "stochastic_wins": 11,
+    "weekday_wins": 7,
+    "weekend_wins": 4,
+    "mean_diff": -74.3
+   }
+  },
+  "Half full (951 bikes)": {
+   "0": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -432.7
+   },
+   "300": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -436.9
+   },
+   "500": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -435.8
+   }
+  },
+  "Half full, 830 bikes": {
+   "0": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -329.5
+   },
+   "300": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -326.4
+   },
+   "500": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -314.6
+   }
+  },
+  "Rule of thumb": {
+   "0": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -114.9
+   },
+   "300": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -112.3
+   },
+   "500": {
+    "stochastic_wins": 13,
+    "weekday_wins": 10,
+    "weekend_wins": 3,
+    "mean_diff": -107.2
+   }
+  },
+  "Today's 6 a.m. levels": {
+   "0": {
+    "stochastic_wins": 12,
+    "weekday_wins": 8,
+    "weekend_wins": 4,
+    "mean_diff": -44.6
+   },
+   "300": {
+    "stochastic_wins": 13,
+    "weekday_wins": 9,
+    "weekend_wins": 4,
+    "mean_diff": -35.3
+   },
+   "500": {
+    "stochastic_wins": 10,
+    "weekday_wins": 6,
+    "weekend_wins": 4,
+    "mean_diff": -26.1
+   }
+  },
+  "Real 3 a.m. inventory": {
+   "0": {
+    "stochastic_wins": 6,
+    "weekday_wins": 2,
+    "weekend_wins": 4,
+    "mean_diff": 8.9
+   },
+   "300": {
+    "stochastic_wins": 6,
+    "weekday_wins": 2,
+    "weekend_wins": 4,
+    "mean_diff": 12.4
+   },
+   "500": {
+    "stochastic_wins": 6,
+    "weekday_wins": 2,
+    "weekend_wins": 4,
+    "mean_diff": 19.2
+   }
+  },
+  "Robust targets": {
+   "0": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -129.8
+   },
+   "300": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -133.3
+   },
+   "500": {
+    "stochastic_wins": 14,
+    "weekday_wins": 10,
+    "weekend_wins": 4,
+    "mean_diff": -134.6
+   }
+  },
+  "Deterministic targets": {
+   "0": {
+    "stochastic_wins": 10,
+    "weekday_wins": 9,
+    "weekend_wins": 1,
+    "mean_diff": -7.1
+   },
+   "300": {
+    "stochastic_wins": 10,
+    "weekday_wins": 9,
+    "weekend_wins": 1,
+    "mean_diff": -7.9
+   },
+   "500": {
+    "stochastic_wins": 10,
+    "weekday_wins": 9,
+    "weekend_wins": 1,
+    "mean_diff": -10.2
+   }
+  },
+  "Stochastic + 10 a.m. shift": {
+   "0": {
+    "stochastic_wins": 2,
+    "weekday_wins": 0,
+    "weekend_wins": 2,
+    "mean_diff": 114.4
+   },
+   "300": {
+    "stochastic_wins": 2,
+    "weekday_wins": 0,
+    "weekend_wins": 2,
+    "mean_diff": 121.3
+   },
+   "500": {
+    "stochastic_wins": 3,
+    "weekday_wins": 0,
+    "weekend_wins": 3,
+    "mean_diff": 114.6
+   }
+  }
+ },
+ "ranking": {
+  "0": [
+   "Stochastic + 10 a.m. shift",
+   "Real 3 a.m. inventory",
+   "Stochastic targets",
+   "Deterministic targets",
+   "Today's 6 a.m. levels",
+   "Rule of thumb",
+   "Robust targets",
+   "Do nothing",
+   "Half full, 830 bikes",
+   "Half full (951 bikes)"
+  ],
+  "300": [
+   "Stochastic + 10 a.m. shift",
+   "Real 3 a.m. inventory",
+   "Stochastic targets",
+   "Deterministic targets",
+   "Today's 6 a.m. levels",
+   "Rule of thumb",
+   "Robust targets",
+   "Do nothing",
+   "Half full, 830 bikes",
+   "Half full (951 bikes)"
+  ],
+  "500": [
+   "Stochastic + 10 a.m. shift",
+   "Real 3 a.m. inventory",
+   "Stochastic targets",
+   "Deterministic targets",
+   "Today's 6 a.m. levels",
+   "Do nothing",
+   "Rule of thumb",
+   "Robust targets",
+   "Half full, 830 bikes",
+   "Half full (951 bikes)"
+  ]
+ },
+ "paired_midday_vs_today": {
+  "0": {
+   "midday_wins": 14,
+   "mean_diff": -158.9
+  },
+  "300": {
+   "midday_wins": 14,
+   "mean_diff": -156.6
+  },
+  "500": {
+   "midday_wins": 14,
+   "mean_diff": -140.7
+  }
+ },
+ "paired_midday_vs_real_3am": {
+  "0": {
+   "midday_wins": 14,
+   "mean_diff": -105.5
+  },
+  "300": {
+   "midday_wins": 14,
+   "mean_diff": -108.9
+  },
+  "500": {
+   "midday_wins": 13,
+   "mean_diff": -95.4
+  }
+ }
+}

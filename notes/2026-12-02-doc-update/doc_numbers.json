@@ -1,0 +1,1137 @@
+{
+ "results": {
+  "greedy-1": {
+   "per_day": 753.9,
+   "total": 10555,
+   "failed_rentals": 201.4,
+   "failed_returns": 552.5,
+   "attempt_rate_pct": 7.13,
+   "weekday": 965.6,
+   "weekend": 224.8,
+   "bikes_moved": 155.6,
+   "vs_none_pct": -9.6,
+   "old_per_day": 758.4,
+   "old_bikes_moved": 151.9
+  },
+  "greedy-2": {
+   "per_day": 645.0,
+   "total": 9030,
+   "failed_rentals": 191.1,
+   "failed_returns": 453.9,
+   "attempt_rate_pct": 6.1,
+   "weekday": 824.1,
+   "weekend": 197.2,
+   "bikes_moved": 267.2,
+   "vs_none_pct": -22.6,
+   "old_per_day": 650.6,
+   "old_bikes_moved": 269.9
+  },
+  "greedy-2-plus-midday": {
+   "per_day": 637.5,
+   "total": 8925,
+   "failed_rentals": 198.7,
+   "failed_returns": 438.8,
+   "attempt_rate_pct": 6.03,
+   "weekday": 811.8,
+   "weekend": 201.8,
+   "bikes_moved": 382.1,
+   "vs_none_pct": -23.5,
+   "old_per_day": 620.3,
+   "old_bikes_moved": 390.9
+  },
+  "greedy-3": {
+   "per_day": 652.0,
+   "total": 9128,
+   "failed_rentals": 182.9,
+   "failed_returns": 469.1,
+   "attempt_rate_pct": 6.16,
+   "weekday": 835.9,
+   "weekend": 192.2,
+   "bikes_moved": 310.9,
+   "vs_none_pct": -21.8,
+   "old_per_day": 646.9,
+   "old_bikes_moved": 308.5
+  },
+  "greedy-4": {
+   "per_day": 623.3,
+   "total": 8726,
+   "failed_rentals": 185.5,
+   "failed_returns": 437.8,
+   "attempt_rate_pct": 5.89,
+   "weekday": 799.6,
+   "weekend": 182.5,
+   "bikes_moved": 326.1,
+   "vs_none_pct": -25.2,
+   "old_per_day": 620.4,
+   "old_bikes_moved": 329.7
+  },
+  "greedy-half-1": {
+   "per_day": 885.6,
+   "total": 12398,
+   "failed_rentals": 221.7,
+   "failed_returns": 663.9,
+   "attempt_rate_pct": 8.39,
+   "weekday": 1106.9,
+   "weekend": 332.2,
+   "bikes_moved": 200.6,
+   "vs_none_pct": 6.2,
+   "old_per_day": 873.0,
+   "old_bikes_moved": 193.5
+  },
+  "greedy-half-2": {
+   "per_day": 982.2,
+   "total": 13751,
+   "failed_rentals": 230.9,
+   "failed_returns": 751.3,
+   "attempt_rate_pct": 9.31,
+   "weekday": 1240.2,
+   "weekend": 337.2,
+   "bikes_moved": 374.3,
+   "vs_none_pct": 17.8,
+   "old_per_day": 951.3,
+   "old_bikes_moved": 374.5
+  },
+  "greedy-half-3": {
+   "per_day": 1059.6,
+   "total": 14835,
+   "failed_rentals": 234.1,
+   "failed_returns": 825.5,
+   "attempt_rate_pct": 10.05,
+   "weekday": 1350.3,
+   "weekend": 333.0,
+   "bikes_moved": 473.2,
+   "vs_none_pct": 27.1,
+   "old_per_day": 1062.4,
+   "old_bikes_moved": 485.6
+  },
+  "greedy-half-4": {
+   "per_day": 1061.2,
+   "total": 14857,
+   "failed_rentals": 236.9,
+   "failed_returns": 824.4,
+   "attempt_rate_pct": 10.07,
+   "weekday": 1350.6,
+   "weekend": 337.8,
+   "bikes_moved": 490.6,
+   "vs_none_pct": 27.3,
+   "old_per_day": 1067.3,
+   "old_bikes_moved": 500.4
+  },
+  "mip-1": {
+   "per_day": 655.2,
+   "total": 9173,
+   "failed_rentals": 185.6,
+   "failed_returns": 469.6,
+   "attempt_rate_pct": 6.19,
+   "weekday": 843.3,
+   "weekend": 185.0,
+   "bikes_moved": 174.3,
+   "vs_none_pct": -21.4,
+   "old_per_day": 658.2,
+   "old_bikes_moved": 174.0
+  },
+  "mip-1-plus-midday": {
+   "per_day": 596.6,
+   "total": 8353,
+   "failed_rentals": 186.1,
+   "failed_returns": 410.6,
+   "attempt_rate_pct": 5.64,
+   "weekday": 765.1,
+   "weekend": 175.5,
+   "bikes_moved": 228.5,
+   "vs_none_pct": -28.4,
+   "old_per_day": 614.6,
+   "old_bikes_moved": 219.6
+  },
+  "mip-2": {
+   "per_day": 624.9,
+   "total": 8749,
+   "failed_rentals": 178.1,
+   "failed_returns": 446.8,
+   "attempt_rate_pct": 5.9,
+   "weekday": 808.1,
+   "weekend": 167.0,
+   "bikes_moved": 254.4,
+   "vs_none_pct": -25.0,
+   "old_per_day": 636.2,
+   "old_bikes_moved": 253.9
+  },
+  "mip-2-capacity-10": {
+   "per_day": 626.3,
+   "total": 8768,
+   "failed_rentals": 180.6,
+   "failed_returns": 445.6,
+   "attempt_rate_pct": 5.92,
+   "weekday": 808.0,
+   "weekend": 172.0,
+   "bikes_moved": 242.0,
+   "vs_none_pct": -24.9,
+   "old_per_day": 631.4,
+   "old_bikes_moved": 240.4
+  },
+  "mip-2-capacity-30": {
+   "per_day": 622.4,
+   "total": 8714,
+   "failed_rentals": 177.4,
+   "failed_returns": 445.0,
+   "attempt_rate_pct": 5.88,
+   "weekday": 804.6,
+   "weekend": 167.0,
+   "bikes_moved": 261.5,
+   "vs_none_pct": -25.3,
+   "old_per_day": 634.3,
+   "old_bikes_moved": 255.9
+  },
+  "mip-2-corrected": {
+   "per_day": 639.2,
+   "total": 8949,
+   "failed_rentals": 177.7,
+   "failed_returns": 461.5,
+   "attempt_rate_pct": 6.04,
+   "weekday": 822.6,
+   "weekend": 180.8,
+   "bikes_moved": 264.7,
+   "vs_none_pct": -23.3,
+   "old_per_day": 652.4,
+   "old_bikes_moved": 272.2
+  },
+  "mip-2-plus-midday": {
+   "per_day": 549.5,
+   "total": 7693,
+   "failed_rentals": 181.7,
+   "failed_returns": 367.8,
+   "attempt_rate_pct": 5.19,
+   "weekday": 703.4,
+   "weekend": 164.8,
+   "bikes_moved": 329.8,
+   "vs_none_pct": -34.1,
+   "old_per_day": 560.3,
+   "old_bikes_moved": 339.7
+  },
+  "mip-3": {
+   "per_day": 614.6,
+   "total": 8604,
+   "failed_rentals": 175.8,
+   "failed_returns": 438.8,
+   "attempt_rate_pct": 5.8,
+   "weekday": 795.4,
+   "weekend": 162.5,
+   "bikes_moved": 303.9,
+   "vs_none_pct": -26.3,
+   "old_per_day": 614.4,
+   "old_bikes_moved": 304.6
+  },
+  "mip-4": {
+   "per_day": 615.8,
+   "total": 8621,
+   "failed_rentals": 174.7,
+   "failed_returns": 441.1,
+   "attempt_rate_pct": 5.81,
+   "weekday": 796.7,
+   "weekend": 163.5,
+   "bikes_moved": 324.0,
+   "vs_none_pct": -26.1,
+   "old_per_day": 613.2,
+   "old_bikes_moved": 325.7
+  },
+  "none": {
+   "per_day": 833.8,
+   "total": 11673,
+   "failed_rentals": 215.1,
+   "failed_returns": 618.6,
+   "attempt_rate_pct": 7.89,
+   "weekday": 1055.4,
+   "weekend": 279.8,
+   "bikes_moved": 0.0,
+   "vs_none_pct": 0.0,
+   "old_per_day": 831.6,
+   "old_bikes_moved": 0.0
+  },
+  "reset-actual": {
+   "per_day": 594.9,
+   "total": 8329,
+   "failed_rentals": 245.9,
+   "failed_returns": 349.1,
+   "attempt_rate_pct": 5.64,
+   "weekday": 726.5,
+   "weekend": 266.0,
+   "bikes_moved": 223.2,
+   "vs_none_pct": -28.6,
+   "old_per_day": null,
+   "old_bikes_moved": null
+  },
+  "reset-deterministic": {
+   "per_day": 610.9,
+   "total": 8552,
+   "failed_rentals": 184.3,
+   "failed_returns": 426.6,
+   "attempt_rate_pct": 5.77,
+   "weekday": 786.1,
+   "weekend": 172.8,
+   "bikes_moved": 353.1,
+   "vs_none_pct": -26.7,
+   "old_per_day": 609.6,
+   "old_bikes_moved": 357.9
+  },
+  "reset-deterministic-corrected": {
+   "per_day": 627.8,
+   "total": 8789,
+   "failed_rentals": 182.8,
+   "failed_returns": 445.0,
+   "attempt_rate_pct": 5.93,
+   "weekday": 807.7,
+   "weekend": 178.0,
+   "bikes_moved": 370.4,
+   "vs_none_pct": -24.7,
+   "old_per_day": 637.4,
+   "old_bikes_moved": 396.7
+  },
+  "reset-half": {
+   "per_day": 1036.5,
+   "total": 14511,
+   "failed_rentals": 269.1,
+   "failed_returns": 767.4,
+   "attempt_rate_pct": 9.85,
+   "weekday": 1318.3,
+   "weekend": 332.0,
+   "bikes_moved": 531.6,
+   "vs_none_pct": 24.3,
+   "old_per_day": 1034.2,
+   "old_bikes_moved": 540.5
+  },
+  "reset-lyft": {
+   "per_day": 648.4,
+   "total": 9077,
+   "failed_rentals": 226.6,
+   "failed_returns": 421.8,
+   "attempt_rate_pct": 6.14,
+   "weekday": 798.3,
+   "weekend": 273.5,
+   "bikes_moved": 324.4,
+   "vs_none_pct": -22.2,
+   "old_per_day": 633.6,
+   "old_bikes_moved": 282.1
+  },
+  "reset-robust": {
+   "per_day": 733.6,
+   "total": 10270,
+   "failed_rentals": 228.4,
+   "failed_returns": 505.2,
+   "attempt_rate_pct": 6.95,
+   "weekday": 939.1,
+   "weekend": 219.8,
+   "bikes_moved": 407.4,
+   "vs_none_pct": -12.0,
+   "old_per_day": 743.0,
+   "old_bikes_moved": 414.1
+  },
+  "reset-robust-corrected": {
+   "per_day": 689.5,
+   "total": 9653,
+   "failed_rentals": 214.5,
+   "failed_returns": 475.0,
+   "attempt_rate_pct": 6.53,
+   "weekday": 869.8,
+   "weekend": 238.8,
+   "bikes_moved": 411.2,
+   "vs_none_pct": -17.3,
+   "old_per_day": 727.4,
+   "old_bikes_moved": 437.1
+  },
+  "reset-rule": {
+   "per_day": 718.7,
+   "total": 10062,
+   "failed_rentals": 257.5,
+   "failed_returns": 461.2,
+   "attempt_rate_pct": 6.83,
+   "weekday": 902.0,
+   "weekend": 260.5,
+   "bikes_moved": 370.4,
+   "vs_none_pct": -13.8,
+   "old_per_day": null,
+   "old_bikes_moved": null
+  },
+  "reset-stochastic": {
+   "per_day": 603.8,
+   "total": 8453,
+   "failed_rentals": 190.7,
+   "failed_returns": 413.1,
+   "attempt_rate_pct": 5.71,
+   "weekday": 774.2,
+   "weekend": 177.8,
+   "bikes_moved": 346.1,
+   "vs_none_pct": -27.6,
+   "old_per_day": 599.9,
+   "old_bikes_moved": 349.9
+  },
+  "reset-stochastic-bikes-120pct": {
+   "per_day": 635.4,
+   "total": 8896,
+   "failed_rentals": 163.2,
+   "failed_returns": 472.2,
+   "attempt_rate_pct": 6.0,
+   "weekday": 817.4,
+   "weekend": 180.5,
+   "bikes_moved": 353.1,
+   "vs_none_pct": -23.8,
+   "old_per_day": 634.8,
+   "old_bikes_moved": 357.9
+  },
+  "reset-stochastic-bikes-80pct": {
+   "per_day": 592.1,
+   "total": 8290,
+   "failed_rentals": 261.1,
+   "failed_returns": 331.0,
+   "attempt_rate_pct": 5.62,
+   "weekday": 742.1,
+   "weekend": 217.2,
+   "bikes_moved": 330.7,
+   "vs_none_pct": -29.0,
+   "old_per_day": 589.0,
+   "old_bikes_moved": 337.4
+  },
+  "reset-stochastic-corrected": {
+   "per_day": 615.0,
+   "total": 8610,
+   "failed_rentals": 188.7,
+   "failed_returns": 426.3,
+   "attempt_rate_pct": 5.81,
+   "weekday": 789.1,
+   "weekend": 179.8,
+   "bikes_moved": 364.2,
+   "vs_none_pct": -26.2,
+   "old_per_day": 629.4,
+   "old_bikes_moved": 384.6
+  },
+  "reset-stochastic-corrected-plus-midday": {
+   "per_day": 641.7,
+   "total": 8984,
+   "failed_rentals": 337.2,
+   "failed_returns": 304.5,
+   "attempt_rate_pct": 6.11,
+   "weekday": 817.0,
+   "weekend": 203.5,
+   "bikes_moved": 851.6,
+   "vs_none_pct": -23.0,
+   "old_per_day": 701.5,
+   "old_bikes_moved": 932.2
+  },
+  "reset-stochastic-plus-midday": {
+   "per_day": 489.4,
+   "total": 6852,
+   "failed_rentals": 233.7,
+   "failed_returns": 255.7,
+   "attempt_rate_pct": 4.64,
+   "weekday": 610.5,
+   "weekend": 186.8,
+   "bikes_moved": 680.0,
+   "vs_none_pct": -41.3,
+   "old_per_day": 484.5,
+   "old_bikes_moved": 680.8
+  }
+ },
+ "daily_range_all_reset_policies": [
+  137,
+  1654
+ ],
+ "paired": {
+  "none -> reset-stochastic": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -230.0,
+   "weekday_diff": -281.2,
+   "weekend_diff": -102.0,
+   "paired_t": -7.01,
+   "sign_test_p": 0.0001
+  },
+  "reset-rule -> reset-stochastic": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -114.9,
+   "weekday_diff": -127.8,
+   "weekend_diff": -82.8,
+   "paired_t": -9.8,
+   "sign_test_p": 0.0001
+  },
+  "reset-deterministic -> reset-stochastic": {
+   "days_b_better": 10,
+   "days_a_better": 4,
+   "weekday_b_better": 9,
+   "weekend_b_better": 1,
+   "mean_diff": -7.1,
+   "weekday_diff": -11.9,
+   "weekend_diff": 5.0,
+   "paired_t": -2.32,
+   "sign_test_p": 0.1796
+  },
+  "reset-lyft -> reset-stochastic": {
+   "days_b_better": 12,
+   "days_a_better": 2,
+   "weekday_b_better": 8,
+   "weekend_b_better": 4,
+   "mean_diff": -44.6,
+   "weekday_diff": -24.1,
+   "weekend_diff": -95.8,
+   "paired_t": -3.89,
+   "sign_test_p": 0.0129
+  },
+  "reset-actual -> reset-stochastic": {
+   "days_b_better": 6,
+   "days_a_better": 8,
+   "weekday_b_better": 2,
+   "weekend_b_better": 4,
+   "mean_diff": 8.9,
+   "weekday_diff": 47.7,
+   "weekend_diff": -88.2,
+   "paired_t": 0.39,
+   "sign_test_p": 0.7905
+  },
+  "reset-robust -> reset-stochastic": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -129.8,
+   "weekday_diff": -164.9,
+   "weekend_diff": -42.0,
+   "paired_t": -6.29,
+   "sign_test_p": 0.0001
+  },
+  "reset-half -> reset-stochastic": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -432.7,
+   "weekday_diff": -544.1,
+   "weekend_diff": -154.2,
+   "paired_t": -7.9,
+   "sign_test_p": 0.0001
+  },
+  "reset-half -> none": {
+   "days_b_better": 12,
+   "days_a_better": 2,
+   "weekday_b_better": 10,
+   "weekend_b_better": 2,
+   "mean_diff": -202.7,
+   "weekday_diff": -262.9,
+   "weekend_diff": -52.2,
+   "paired_t": -5.52,
+   "sign_test_p": 0.0129
+  },
+  "reset-stochastic -> reset-stochastic-corrected": {
+   "days_b_better": 3,
+   "days_a_better": 10,
+   "weekday_b_better": 1,
+   "weekend_b_better": 2,
+   "mean_diff": 11.2,
+   "weekday_diff": 14.9,
+   "weekend_diff": 2.0,
+   "paired_t": 2.91,
+   "sign_test_p": 0.1796
+  },
+  "reset-lyft -> reset-stochastic-plus-midday": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -158.9,
+   "weekday_diff": -187.8,
+   "weekend_diff": -86.8,
+   "paired_t": -8.67,
+   "sign_test_p": 0.0001
+  },
+  "reset-actual -> reset-stochastic-plus-midday": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -105.5,
+   "weekday_diff": -116.0,
+   "weekend_diff": -79.2,
+   "paired_t": -8.37,
+   "sign_test_p": 0.0001
+  },
+  "reset-actual -> mip-2-plus-midday": {
+   "days_b_better": 10,
+   "days_a_better": 4,
+   "weekday_b_better": 6,
+   "weekend_b_better": 4,
+   "mean_diff": -45.4,
+   "weekday_diff": -23.1,
+   "weekend_diff": -101.2,
+   "paired_t": -2.41,
+   "sign_test_p": 0.1796
+  },
+  "reset-actual -> mip-1-plus-midday": {
+   "days_b_better": 7,
+   "days_a_better": 7,
+   "weekday_b_better": 3,
+   "weekend_b_better": 4,
+   "mean_diff": 1.7,
+   "weekday_diff": 38.6,
+   "weekend_diff": -90.5,
+   "paired_t": 0.07,
+   "sign_test_p": 1
+  },
+  "reset-actual -> mip-2": {
+   "days_b_better": 6,
+   "days_a_better": 8,
+   "weekday_b_better": 2,
+   "weekend_b_better": 4,
+   "mean_diff": 30.0,
+   "weekday_diff": 81.6,
+   "weekend_diff": -99.0,
+   "paired_t": 1.09,
+   "sign_test_p": 0.7905
+  },
+  "reset-lyft -> mip-2-plus-midday": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -98.9,
+   "weekday_diff": -94.9,
+   "weekend_diff": -108.8,
+   "paired_t": -7.66,
+   "sign_test_p": 0.0001
+  },
+  "reset-lyft -> reset-actual": {
+   "days_b_better": 11,
+   "days_a_better": 3,
+   "weekday_b_better": 9,
+   "weekend_b_better": 2,
+   "mean_diff": -53.4,
+   "weekday_diff": -71.8,
+   "weekend_diff": -7.5,
+   "paired_t": -2.83,
+   "sign_test_p": 0.0574
+  },
+  "none -> reset-actual": {
+   "days_b_better": 12,
+   "days_a_better": 1,
+   "weekday_b_better": 10,
+   "weekend_b_better": 2,
+   "mean_diff": -238.9,
+   "weekday_diff": -328.9,
+   "weekend_diff": -13.8,
+   "paired_t": -4.7,
+   "sign_test_p": 0.0129
+  },
+  "mip-4 -> mip-1-plus-midday": {
+   "days_b_better": 10,
+   "days_a_better": 4,
+   "weekday_b_better": 9,
+   "weekend_b_better": 1,
+   "mean_diff": -19.1,
+   "weekday_diff": -31.6,
+   "weekend_diff": 12.0,
+   "paired_t": -2.2,
+   "sign_test_p": 0.1796
+  },
+  "greedy-1 -> mip-1": {
+   "days_b_better": 14,
+   "days_a_better": 0,
+   "weekday_b_better": 10,
+   "weekend_b_better": 4,
+   "mean_diff": -98.7,
+   "weekday_diff": -122.3,
+   "weekend_diff": -39.8,
+   "paired_t": -4.37,
+   "sign_test_p": 0.0001
+  },
+  "greedy-2-plus-midday -> mip-2-plus-midday": {
+   "days_b_better": 12,
+   "days_a_better": 2,
+   "weekday_b_better": 8,
+   "weekend_b_better": 4,
+   "mean_diff": -88.0,
+   "weekday_diff": -108.4,
+   "weekend_diff": -37.0,
+   "paired_t": -3.72,
+   "sign_test_p": 0.0129
+  },
+  "mip-2 -> mip-2-plus-midday": {
+   "days_b_better": 11,
+   "days_a_better": 2,
+   "weekday_b_better": 10,
+   "weekend_b_better": 1,
+   "mean_diff": -75.4,
+   "weekday_diff": -104.7,
+   "weekend_diff": -2.2,
+   "paired_t": -4.49,
+   "sign_test_p": 0.0574
+  },
+  "reset-stochastic -> reset-stochastic-plus-midday": {
+   "days_b_better": 12,
+   "days_a_better": 2,
+   "weekday_b_better": 10,
+   "weekend_b_better": 2,
+   "mean_diff": -114.4,
+   "weekday_diff": -163.7,
+   "weekend_diff": 9.0,
+   "paired_t": -4.42,
+   "sign_test_p": 0.0129
+  }
+ },
+ "truck_table": {
+  "mip-1": {
+   "truck_hours": 6,
+   "bikes_moved": 174.3,
+   "per_day": 655.2,
+   "avoided_per_truck_hour": 29.8
+  },
+  "mip-2": {
+   "truck_hours": 12,
+   "bikes_moved": 254.4,
+   "per_day": 624.9,
+   "avoided_per_truck_hour": 17.4
+  },
+  "mip-3": {
+   "truck_hours": 18,
+   "bikes_moved": 303.9,
+   "per_day": 614.6,
+   "avoided_per_truck_hour": 12.2
+  },
+  "mip-4": {
+   "truck_hours": 24,
+   "bikes_moved": 324.0,
+   "per_day": 615.8,
+   "avoided_per_truck_hour": 9.1
+  },
+  "mip-1-plus-midday": {
+   "truck_hours": 9,
+   "bikes_moved": 228.5,
+   "per_day": 596.6,
+   "avoided_per_truck_hour": 26.3
+  },
+  "mip-2-plus-midday": {
+   "truck_hours": 18,
+   "bikes_moved": 329.8,
+   "per_day": 549.5,
+   "avoided_per_truck_hour": 15.8
+  }
+ },
+ "truck_marginals": {
+  "second_overnight_per_added_hour": 5.0,
+  "third_overnight_per_added_hour": 1.7,
+  "fourth_overnight_per_added_hour": -0.2,
+  "midday_added_to_one_truck_per_hour": 19.5,
+  "midday_added_to_two_trucks_per_hour": 12.6,
+  "mip_vs_greedy_pct": {
+   "1": 13.1,
+   "2": 3.1,
+   "3": 5.7,
+   "4": 1.2,
+   "2+midday": 13.8
+  }
+ },
+ "solver": {
+  "mip-1-plus-midday": {
+   "midday": {
+    "solves": 14,
+    "proven_optimal": 0,
+    "within_1pct": 0,
+    "no_plan": 1,
+    "mean_seconds": 30.0,
+    "median_gap_pct": 7.6
+   },
+   "overnight": {
+    "solves": 14,
+    "proven_optimal": 13,
+    "within_1pct": 13,
+    "no_plan": 0,
+    "mean_seconds": 5.0,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 28,
+    "proven_optimal": 13,
+    "within_1pct": 13,
+    "no_plan": 1,
+    "mean_seconds": 17.5,
+    "median_gap_pct": 1.1
+   }
+  },
+  "mip-1": {
+   "overnight": {
+    "solves": 14,
+    "proven_optimal": 14,
+    "within_1pct": 14,
+    "no_plan": 0,
+    "mean_seconds": 6.3,
+    "median_gap_pct": 0.1
+   },
+   "all": {
+    "solves": 14,
+    "proven_optimal": 14,
+    "within_1pct": 14,
+    "no_plan": 0,
+    "mean_seconds": 6.3,
+    "median_gap_pct": 0.1
+   }
+  },
+  "mip-2-capacity-10": {
+   "overnight": {
+    "solves": 28,
+    "proven_optimal": 23,
+    "within_1pct": 23,
+    "no_plan": 0,
+    "mean_seconds": 9.1,
+    "median_gap_pct": 0.2
+   },
+   "all": {
+    "solves": 28,
+    "proven_optimal": 23,
+    "within_1pct": 23,
+    "no_plan": 0,
+    "mean_seconds": 9.1,
+    "median_gap_pct": 0.2
+   }
+  },
+  "mip-2-capacity-30": {
+   "overnight": {
+    "solves": 28,
+    "proven_optimal": 28,
+    "within_1pct": 28,
+    "no_plan": 0,
+    "mean_seconds": 2.6,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 28,
+    "proven_optimal": 28,
+    "within_1pct": 28,
+    "no_plan": 0,
+    "mean_seconds": 2.6,
+    "median_gap_pct": 0.0
+   }
+  },
+  "mip-2-corrected": {
+   "overnight": {
+    "solves": 28,
+    "proven_optimal": 25,
+    "within_1pct": 25,
+    "no_plan": 0,
+    "mean_seconds": 5.7,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 28,
+    "proven_optimal": 25,
+    "within_1pct": 25,
+    "no_plan": 0,
+    "mean_seconds": 5.7,
+    "median_gap_pct": 0.0
+   }
+  },
+  "mip-2-plus-midday": {
+   "midday": {
+    "solves": 28,
+    "proven_optimal": 0,
+    "within_1pct": 0,
+    "no_plan": 5,
+    "mean_seconds": 30.0,
+    "median_gap_pct": 8.1
+   },
+   "overnight": {
+    "solves": 28,
+    "proven_optimal": 28,
+    "within_1pct": 28,
+    "no_plan": 0,
+    "mean_seconds": 4.2,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 56,
+    "proven_optimal": 28,
+    "within_1pct": 28,
+    "no_plan": 5,
+    "mean_seconds": 17.1,
+    "median_gap_pct": 0.4
+   }
+  },
+  "mip-2": {
+   "overnight": {
+    "solves": 28,
+    "proven_optimal": 26,
+    "within_1pct": 26,
+    "no_plan": 0,
+    "mean_seconds": 5.4,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 28,
+    "proven_optimal": 26,
+    "within_1pct": 26,
+    "no_plan": 0,
+    "mean_seconds": 5.4,
+    "median_gap_pct": 0.0
+   }
+  },
+  "mip-3": {
+   "overnight": {
+    "solves": 42,
+    "proven_optimal": 42,
+    "within_1pct": 42,
+    "no_plan": 0,
+    "mean_seconds": 3.8,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 42,
+    "proven_optimal": 42,
+    "within_1pct": 42,
+    "no_plan": 0,
+    "mean_seconds": 3.8,
+    "median_gap_pct": 0.0
+   }
+  },
+  "mip-4": {
+   "overnight": {
+    "solves": 56,
+    "proven_optimal": 55,
+    "within_1pct": 55,
+    "no_plan": 0,
+    "mean_seconds": 2.8,
+    "median_gap_pct": 0.0
+   },
+   "all": {
+    "solves": 56,
+    "proven_optimal": 55,
+    "within_1pct": 55,
+    "no_plan": 0,
+    "mean_seconds": 2.8,
+    "median_gap_pct": 0.0
+   }
+  }
+ },
+ "inputs": {
+  "stations": 101,
+  "docks": 1969,
+  "binaries": 2070,
+  "bikes": 830,
+  "bikes_80pct": 664,
+  "bikes_120pct": 996,
+  "half_full_bikes": 951,
+  "six_am_levels_sum": 843,
+  "start_inventory_oct18": 796,
+  "night_median_sum": 837,
+  "actual_3am_totals": [
+   796,
+   811,
+   751,
+   755,
+   726,
+   745,
+   765,
+   802,
+   861,
+   841,
+   745,
+   812,
+   855,
+   756
+  ],
+  "train_days": 37,
+  "train_weekdays": 26,
+  "train_weekend": 11,
+  "first_train": "2026-09-11",
+  "last_train": "2026-10-17",
+  "test_days": 14,
+  "test_weekdays": 10,
+  "test_weekend": 4,
+  "cambridge_trips_sep1_oct31": 456047,
+  "cambridge_trips_model": 379096,
+  "train_trips": 275651,
+  "test_trips": 103445,
+  "rentals_per_day_train": 5446,
+  "weekday_rentals": 6021,
+  "weekend_rentals": 4087,
+  "rentals_per_day_all_model_days": 5429,
+  "day_pickups_min_max": [
+   860,
+   7446
+  ],
+  "share_pickups_2_to_4am_pct": 0.57
+ },
+ "correction": {
+  "weekday_pickup_pct": 14.3,
+  "weekday_dropoff_pct": 9.5,
+  "weekend_pickup_pct": 6.2,
+  "weekend_dropoff_pct": 5.0,
+  "capped_pickup_cells": 234,
+  "capped_dropoff_cells": 43,
+  "cells": 2424
+ },
+ "targets": {
+  "sum": 830,
+  "bikes_to_move_from_6am_levels": 105,
+  "bikes_removed_from_6am_levels": 118,
+  "stations_differ_3plus": 35,
+  "top10_arrivals_fill_pct": {
+   "targets": 0,
+   "six_am": 4,
+   "real_3am_weekdays": 3
+  },
+  "top10_departures_fill_pct": {
+   "targets": 96,
+   "six_am": 86,
+   "real_3am_weekdays": 81
+  },
+  "mean_bikes_differ_from_real_3am_weekdays": 161,
+  "weekday_curve_objective": {
+   "deterministic": 941.2,
+   "stochastic": 1170.3,
+   "robust": 2261.3
+  }
+ },
+ "ames": {
+  "name": "Ames St at Main St",
+  "docks": 18,
+  "net_7_10am_weekday": 89.7,
+  "october_net_in": 1057,
+  "target": 0,
+  "half": 9
+ },
+ "snapshots_train": {
+  "first": "2026-09-11 03:01:38",
+  "last": "2026-10-18 02:50:21",
+  "snapshots": 4383,
+  "rows": 431777,
+  "service_days": 37,
+  "weekdays": 26,
+  "weekend_days": 11,
+  "weekday_pct": {
+   "was_empty": 12.9,
+   "was_full": 6.7
+  },
+  "weekend_pct": {
+   "was_empty": 8.4,
+   "was_full": 3.7
+  },
+  "weekday_empty_by_clock_hour": [
+   18.0,
+   19.6,
+   20.3,
+   19.4,
+   18.9,
+   17.0,
+   12.4,
+   6.9,
+   4.8,
+   9.5,
+   11.0,
+   10.3,
+   8.8,
+   6.8,
+   5.2,
+   3.8,
+   4.6,
+   9.4,
+   14.3,
+   16.7,
+   17.9,
+   19.1,
+   17.5,
+   17.0
+  ],
+  "weekday_full_by_clock_hour": [
+   10.0,
+   10.3,
+   11.1,
+   10.3,
+   9.8,
+   8.4,
+   5.8,
+   1.7,
+   2.3,
+   9.1,
+   11.9,
+   10.5,
+   8.0,
+   6.8,
+   4.5,
+   2.6,
+   1.7,
+   1.7,
+   2.9,
+   4.3,
+   5.0,
+   5.9,
+   7.2,
+   8.9
+  ],
+  "weekend_empty_by_clock_hour": [
+   9.4,
+   9.8,
+   10.3,
+   13.6,
+   13.6,
+   13.2,
+   12.6,
+   11.1,
+   7.9,
+   6.0,
+   6.2,
+   6.0,
+   6.0,
+   6.4,
+   7.1,
+   7.0,
+   5.9,
+   5.8,
+   5.9,
+   7.1,
+   7.9,
+   7.3,
+   7.5,
+   8.5
+  ],
+  "weekend_full_by_clock_hour": [
+   4.1,
+   4.4,
+   4.9,
+   7.2,
+   7.6,
+   7.8,
+   6.6,
+   4.8,
+   3.0,
+   2.3,
+   2.7,
+   2.6,
+   2.5,
+   2.8,
+   3.5,
+   3.4,
+   2.2,
+   1.8,
+   1.6,
+   2.1,
+   2.8,
+   2.7,
+   3.1,
+   3.0
+  ],
+  "stations_ever_empty": 96,
+  "stations_ever_full": 91,
+  "bikes_at_3am": {
+   "median": 832,
+   "min": 687,
+   "max": 912,
+   "nights": 37,
+   "model_budget": 830
+  }
+ },
+ "snapshots_all": {
+  "snapshots": 5997,
+  "rows": 594443,
+  "first": "2026-09-11 03:01:38",
+  "last": "2026-10-31 19:49:22"
+ }
+}
